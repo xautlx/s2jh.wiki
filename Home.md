@@ -1,0 +1,1 @@
+Welcome to the s2jh wiki!
