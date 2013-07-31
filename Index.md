@@ -1,0 +1,39 @@
+## Introduction
+
+通过企业级应用开发项目经验及技术总结，提取整理一套基于主流开源技术架构的基础开发框架，提供一个JEE相关主流开源技术架构整合及一些基础通用功能和组件的设计实现的最佳实践和参考样例。
+
+> **提示**：为了方便用户区分链接资源是外部和内部，文档特别以![link](images/link.gif)标识：链接前面有此图标说明是外部链接，如果你已经熟悉相关概念可以忽略点击；没有此标识说明是文档内部链接，建议点击访问以完整查阅项目文档。
+
+## Features
+
+* 面向主流企业级WEB应用系统的界面和基础功能设计实现
+* 主体基于主流的SSH（Struts2+Spring3+Hibernate4）架构
+* 引入JPA、Spring-Data-JPA提升持久层架构规范性和开发效率
+* 基于JQuery及相关插件以及Bootstrap的CSS样式框架UI自定义组件整合
+* 提供一个基础的代码生成框架，简化实现基本的CRUD功能开发
+* 纯粹的免费开源技术选型，不涉及直接的收费License技术组件
+* 基于Maven的组件依赖管理模式，并扩展介绍持续集成开发配置
+
+## Quick Start
+
+* [Snapshoot View](Snapshoot) - 浏览典型UI截图，大致了解开发框架特性
+* [Executable War](ExecutableWAR) - 下载独立运行封装包(75M左右)，本地一键快速启动运行应用
+
+## Architecture
+
+* [Technical List](TechList) - 框架主要技术(Java/Web/Tool)组件列表介绍
+* [UI Design](UI) - UI交互界面设计说明
+* [Customize Tags](CustomizeTags) - 基于Struts2+Freemaker扩展封装的定制UI标签库
+* [Technical Features](TechFeature) - 主要技术选型和设计说明
+* [RoadMap](RoadMap) - 粗略的开发框架路线计划
+
+## Dev Guide
+
+* [Code Generation](CodeGeneration) - 用于基本CURD框架代码生成的工具
+* [Dev Steps](DevSteps) - 基于开发框架进行功能开发的基本过程介绍
+
+## Reference
+
+* [![link](images/link.gif)SpringSide](https://github.com/springside/) - “SpringSide是以Spring Framework为核心的，Pragmatic风格的JavaEE应用参考示例，是JavaEE世界中的主流技术选型，最佳实践的总结与演示”。
+本框架其中一些技术选型和整合也充分借鉴参考了SpringSide的最佳实践，如果说SpringSide是一把精巧多功能的瑞士军刀，那可以理解本框架目标是以此雕刻出一个面向企业应用开发的半成品工程。
+* [![link](images/link.gif)Nutch Htmlunit Plugin](https://github.com/xautlx/nutch-htmlunit) - 本人另外一个开源项目：基于Htmlunit扩展的Nutch支持AJAX页面抓取插件

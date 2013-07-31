@@ -1,1 +1,1 @@
-Welcome to the s2jh wiki!
+[点击访问文档主界面](https://github.com/xautlx/s2jh/wiki/Index)
