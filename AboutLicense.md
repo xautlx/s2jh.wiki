@@ -18,4 +18,4 @@
 
 ## 许可协议
 
-[https://github.com/xautlx/s2jh/blob/master/LICENSE.md](https://github.com/xautlx/s2jh/blob/master/LICENSE.md)
+具体的许可协议说明详见：[https://github.com/xautlx/s2jh/blob/master/LICENSE.md](https://github.com/xautlx/s2jh/blob/master/LICENSE.md)
