@@ -1,4 +1,4 @@
-## 关于授权那点事
+## 关于许可协议那点事
 
 首先开门见山的说明：严格来说本框架  **未100%开源** ，保留
 [common-service/src/main/resources/META-INF/resources/components/jquery-ext](https://github.com/xautlx/s2jh/tree/master/common-service/src/main/resources/META-INF/resources/components/jquery-ext)
