@@ -1,6 +1,7 @@
 ## 关于授权那点事
 
-首先开门见山的说明：严格来说本框架未100%%开源，保留common-service/src/main/resources/META-INF/resources/components/jquery-ext
+首先开门见山的说明：严格来说本框架未100%%开源，保留
+[common-service/src/main/resources/META-INF/resources/components/jquery-ext](https://github.com/xautlx/s2jh/tree/master/common-service/src/main/resources/META-INF/resources/components/jquery-ext)
 目录下面几个增强扩展的JS文件以YUI Compressor's Minify混淆压缩格式提供，除此之外所有Java、JSP、XML等文件均以原始完整的源码文件发布。
 
 其目的你懂的，毕竟整套框架目前基本仅靠个人兴趣爱好和平时业余时间维护，如果能在开源共享和利益来源两者之间找到一个合理的平衡点，寻求一种项目的可持续发展模式，也可以算是自身不断优化改进框架的成就和动力所在。
