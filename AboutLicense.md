@@ -1,6 +1,6 @@
 ## 关于授权那点事
 
-首先开门见山的说明：严格来说本框架**未100%%开源**，保留
+首先开门见山的说明：严格来说本框架  **未100%开源** ，保留
 [common-service/src/main/resources/META-INF/resources/components/jquery-ext](https://github.com/xautlx/s2jh/tree/master/common-service/src/main/resources/META-INF/resources/components/jquery-ext)
 目录下面几个增强扩展的JS文件以YUI Compressor's Minify混淆压缩格式提供，除此之外所有Java、JSP、XML等文件均以原始完整的源码文件发布。
 
