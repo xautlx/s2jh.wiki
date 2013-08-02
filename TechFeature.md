@@ -6,6 +6,7 @@
 
 * [基于角色控制的权限设计](RBAC) - 基于RBAC模型的基础权限管理设计实现
 * [数据操作审计](DataAudit) - 基于Hibernate Envers的专业数据操作审计支持
+* [报表功能展示](Report) - 基于JasperReport的报表功能展示
 * [Grid组件功能](Grid) - 功能强大丰富的表格Grid组件封装增强
 
 同时，强烈建议访问阅读[![link](images/link.gif)SpringSide](https://github.com/springside)开源项目的[![link](images/link.gif)技术选型说明](https://github.com/springside/springside4/wiki/Design)和[![link](images/link.gif)技术参考文档](https://github.com/springside/springside4/wiki/Reference)，
