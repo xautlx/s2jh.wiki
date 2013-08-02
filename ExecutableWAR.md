@@ -1,5 +1,3 @@
-考虑到成本和管理问题，暂未提供托管运行的示例应用站点，当然如果有愿意提供免费托管运行空间的朋友可[联系我](ContactMe)，非常感谢！
-
 为了用户能方便快捷的在本地运行开发框架示例应用，开发框架构建提供一个基于嵌入式Jetty和H2的独立可执行war包。用户只需下载相关jar组件、war文件以及一个启动bat脚本文件到本地，由于可执行war应用已经包含一个嵌入式运行环境，因此无需额外安装配置J2EE Server或Database，只需确保本地安装配置好JDK5+的Java运行环境即可。
 
 ## 可执行文件获取
@@ -9,7 +7,6 @@
 * HTTPS clone URL： https://github.com/xautlx/s2jh.quickstart.git
 * SSH clone URL：[git@github.com:xautlx/s2jh.quickstart.git](git@github.com:xautlx/s2jh.quickstart.git)
 * Subversion checkout URL： https://github.com/xautlx/s2jh.quickstart
-* 如果下载或运行遇到问题，可直接[联系我](ContactMe)提供协助
 
 说明：按理说可执行WAR文件应该只需打包成一个文件即可，而在此项目中分解为一个simplified简化的war文件和lib目录下一系列jar文件，主要是考虑到如果做成一个文件一来github上传操作很慢不稳定容易失败，二来我每次更新war中的框架代码文件需要重新上传更新整个尺寸很大的文件（其中大部分是一系列jar文件占文件大小）不划算。
 
