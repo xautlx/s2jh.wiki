@@ -338,6 +338,21 @@ public class S2DateTag extends DateTag {
     private String label;
 ```
 
+
+* S2KindEditorTag
+   
+```
+/**
+ * 基于KindEditor封装的大文本录入组件标签
+ * 用法示例：<s2:kindeditor name="description" label="描述" rows="3"/> 
+ */
+public class S2KindEditorTag extends TextareaTag {
+
+    protected String validator;
+```
+
+![S2KindEditorTag](images/tags-S2KindEditorTag.gif)
+
 * S2DynamicTableTag
    
 ```
