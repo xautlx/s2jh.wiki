@@ -66,7 +66,7 @@
     <td>XX</td><td>poi</td><td>3.7</td><td>Apache POI - Java API To Access Microsoft Format Files</td><td>http://poi.apache.org/</td>
   </tr>    
   <tr>
-    <td>XX</td><td>jasperreports</td><td>4.5.X</td><td>报表组件</td><td>http://jasperreports.sourceforge.net</td>
+    <td>XX</td><td>jasperreports</td><td>5.X</td><td>报表组件</td><td>http://jasperreports.sourceforge.net</td>
   </tr>
   <tr>
     <td>XX</td><td>jackson</td><td>2.X</td><td>JSON序列化组件</td><td>http://jackson.codehaus.org/</td>
@@ -142,7 +142,7 @@
     <td>XXX</td><td>Spring Tool Suite</td><td>3.1.X.RELEASE</td><td>Eclipse IDE</td><td>http://www.springsource.org/sts</td>
   </tr>
   <tr>
-    <td>XXX</td><td>iReport</td><td>4.5.X</td><td>JasperReport报表可视化设计工具</td><td>http://community.jaspersoft.com/project/ireport-designer</td>
+    <td>XXX</td><td>iReport</td><td>5.X</td><td>JasperReport报表可视化设计工具</td><td>http://community.jaspersoft.com/project/ireport-designer</td>
   </tr>  
   <tr>
     <td>X</td><td>apache-maven</td><td>3.0.4</td><td>依赖配置管理工具</td><td>http://maven.apache.org/index.html</td>
