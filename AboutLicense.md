@@ -17,7 +17,6 @@
 
 **但如果你对此没有100%全开源的做法有所顾虑介怀甚至报以鄙视，那敬请你绕行！**
 
-
 ## 许可协议
 
 具体的许可协议说明详见：[https://github.com/xautlx/s2jh/blob/master/LICENSE.md](https://github.com/xautlx/s2jh/blob/master/LICENSE.md)
