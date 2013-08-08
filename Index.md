@@ -31,8 +31,8 @@
 ## Dev Guide
 
 * [Code Generator](CodeGenerator) - 用于基本CURD框架代码生成的工具
-* [Dev Steps](DevSteps) - 基于开发框架进行功能开发的基本过程介绍
 * [Basic Functions](Functions) - 框架已经实现的基础功能介绍说明
+* [Dev Steps](DevSteps) - 基于开发框架进行功能开发的基本过程介绍
 * [Project Site](https://github.com/xautlx/s2jh) - 工程托管GitHub的主入口地址
 
 ## Reference
