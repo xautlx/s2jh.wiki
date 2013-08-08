@@ -17,7 +17,7 @@
 ## Quick Start
 
 * [About License](AboutLicense) - 开源？免费？请首先移步许可协议说明
-* [Snapshoot View](Snapshoot) - 浏览典型UI截图，大致了解开发框架特性
+* [Snapshot View](Snapshot) - 浏览典型UI截图，大致了解开发框架特性
 * [Executable War](ExecutableWAR) - 下载独立运行封装包(75M左右)，本地一键快速启动运行应用
 
 ## Architecture
