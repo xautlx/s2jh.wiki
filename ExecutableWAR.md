@@ -14,7 +14,7 @@
 
 通过Git或其他方式获取到 https://github.com/xautlx/s2jh.quickstart 相同结构的目录文件后，先检查本地端口占用情况：
 
-* 默认设置Jetty运行端口号为8080，可修改quickstart.bat中参数调整
+* 默认设置Jetty运行端口号为8080(如Oracle XE可能会使用此端口)， 可修改quickstart.bat中参数调整
 * H2数据库采用缺省端口号，如果有运行H2实例，请先行关闭
 
 之后执行quickstart.bat，会在当前目录下创建work目录，解压或拷贝一系列相关war文件和jar文件，直到控制台无错误异常，显示到“INFO:oejs.AbstractConnector:Started SelectChannelConnector@0.0.0.0:8080”，则说明应用已启动完毕。
