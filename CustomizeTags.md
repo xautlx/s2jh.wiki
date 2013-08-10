@@ -344,11 +344,16 @@ public class S2DateTag extends DateTag {
 ```
 /**
  * 基于KindEditor封装的大文本录入组件标签
- * 用法示例：<s2:kindeditor name="description" label="描述" rows="3"/> 
+ * 用法示例：<s2:kindeditor name="description" label="描述" rows="3"/>
  */
 public class S2KindEditorTag extends TextareaTag {
 
-    protected String validator;
+    /**
+     * 配置编辑器的工具栏，其中”/”表示换行，”|”表示分隔符。
+     * http://www.kindsoft.net/docs/option.html#items
+     * 未提供参数取组件默认配置项，内置“simple”表示简单配置项，其余可按照组件文档提供配置项定义
+     */
+    protected String items;
 ```
 
 ![S2KindEditorTag](images/tags-S2KindEditorTag.gif)
