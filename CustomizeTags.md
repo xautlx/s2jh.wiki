@@ -324,6 +324,23 @@ public class S2SingleFileTag extends TextFieldTag {
 
 ![S2SingleFileTag](images/tags-S2SingleFileTag.gif)
 
+* S2FileTag
+   
+```
+/**
+ * 生成基于自定义的附件文件对象的显示和下载链接
+ * 示例：<s2:file value="r2File" label="关联附件"/>
+ */
+public class S2FileTag extends ComponentTagSupport {
+
+    /** Bootstrap样式label属性定义 */
+    private String label;
+
+    /** 返回附件对象实例   @see File.FileDef  */
+    private String value;
+```
+
+![S2FileTag](images/tags-S2FileTag.gif)
 
 * S2DateTag
    
