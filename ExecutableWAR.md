@@ -21,7 +21,7 @@
 
 至此浏览器访问( **强烈建议使用FireFox最新版浏览器，其他浏览器可能出现样式问题** )：http://localhost:8080/showcase/ 即可全功能访问开发框架样例应用。
 
-登录界面直接点击左下方的“admin”链接即可已超级管理员访问系统。登录进入主界面后显示形如[功能主界面](Snapshoot)。
+登录界面直接点击左下方的“admin”链接即可已超级管理员访问系统。登录进入主界面后显示形如[功能主界面](Snapshot)。
 
 ![quickstart](images/quickstart.gif)
 
