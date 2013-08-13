@@ -2,6 +2,11 @@
 
 E-Mail: xautlx@hotmail.com
 
+### 最近主要技术方向
+
+* 基于Lucene/Solr/Nutch等搜索和推荐引擎
+* 继续完善本开发框架
+
 ### 个人资料简介
 
 * 2004-2007 任职于一大型国有企业IT部门，SE/SD设计开发工程师
