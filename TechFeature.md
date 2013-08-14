@@ -26,7 +26,7 @@
 并结合lesscss-maven-plugin实现构建过程自动基于less文件定义生成对应css文件支持。详见common-service工程pom.xml中文件定义。
 
 **Embedded Resource**： 为了组件封装的目的尝试把JS、CSS和JSP等文件以Jar方式加载，或许有人用过Struts2 Embedded JSP Plugin，
-不过如果你的项目的JEE Server支持新版的[![link](images/link.gif)Servlet3.0 JSR315规范](http://jcp.org/en/jsr/detail?id=315)那就方便了，直接把相关JS、CSS和JSP等文件放到Jar文件的META-INF/resources目录下即可，
+不过如果你的项目的JEE Server(如Tomcat7+, Tomcat6不支持)支持新版的[![link](images/link.gif)Servlet3.0 JSR315规范](http://jcp.org/en/jsr/detail?id=315)那就方便了，直接把相关JS、CSS和JSP等文件放到Jar文件的META-INF/resources目录下即可，
 详见开发框架common-service的src/main/resources/META-INF/resources目录即一目了然，终于可以优雅的jar文件方式提供组件分发了。
 当然如果你的项目应用服务器版本较低不支持这个特性也不用急，只需简单把resources目录下相关文件直接拷贝到常规的webapp目录下就行了。
 
