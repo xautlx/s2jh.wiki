@@ -24,16 +24,17 @@
 
 * [Technical List](TechList) - 框架主要技术(Java/Web/Tool)组件列表介绍
 * [UI Design](UI) - UI交互界面设计说明
-* [Customize Tags](CustomizeTags) - 基于Struts2+Freemaker扩展封装的定制UI标签库
+* [Customize Tags](CustomizeTags) - 快速提高开发效率和UI一致性的扩展定制UI标签库
 * [Technical Features](TechFeature) - 主要技术选型和设计说明
 * [RoadMap](RoadMap) - 粗略的开发框架路线计划
 
-## Dev Guide
+## Development Guide
 
 * [Code Generator](CodeGenerator) - 用于基本CURD框架代码生成的工具
 * [Basic Functions](Functions) - 框架已经实现的基础功能介绍说明
-* [Dev Steps](DevSteps) - 基于开发框架进行功能开发的基本过程介绍
+* [Development Steps](DevSteps) - 基于开发框架进行功能开发的基本过程介绍
 * [Project Site](https://github.com/xautlx/s2jh) - 工程托管GitHub的主入口地址
+* [FAQ](FAQ) - 常见问题或设计思路说明
 
 ## Reference
 
