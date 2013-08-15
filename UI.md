@@ -58,7 +58,7 @@ jqGrid组件可参考其官方[![link](images/link.gif)Wiki文档](http://www.tr
 ## Edit编辑界面设计
 
 * 结合各标签表单组件的组合使用和Bootstrap样式布局
-* 基于JQuery Validation进行表单校验，详见框架[对于Form/Data Validation的增强](CustomizeTags#formdata-validation)
+* 基于JQuery Validation进行表单校验，详见框架[对于Form/Data Validation的增强](CustomizeTags#wiki-formdata-validation)
 * 基于<s:hidden name="version" />进行数据修改的乐观锁控制
 * 基于<s:token />进行表单重复提交处理控制，并对默认Struts Token机制进行扩展处理，具体可参考ExtTokenInterceptor
 * “保存”按钮一般用于连续编辑，点击后会刷新当前Tab以便保存数据后继续编辑其他Tab数据内容；“保存并关闭”则保存数据后关闭当前Tab

@@ -13,7 +13,7 @@ Struts1已经算是过去时了，因此在此讨论只涉及到Struts2。有关
 SpringMVC的注解定义方式虽然灵活，但是如果对于大型企业应用开发没有良好的约定规范而由开发人员自由注解定义那简直就是灾难，为了得知一个URL请求对应哪个Controller代码还需要全文查询Java代码进行定位。
 而struts2-convention-plugin基于约定大于配置的规则，可以使URL和相关Action、JSP代码强制映射，可以快速根据URL反推定位相关代码文件路径位置和名称，简化项目运维成本。
 * **Data Binding**：SpringMVC基于注解支持Method级别细粒度数据绑定，Struts基于OGNL语法进行Model和Action更广范围的数据绑定。虽然SpringMVC的绑定机制提供更严谨的数据处理模式，但是对于企业应用来说Struts更粗粒度的处理模式反倒可以简化复杂业务数据绑定处理。
-* **Data Validation**：SpringMVC提供JSR303支持，框架对此专门做了扩展设计，详见[对于Form/Data Validation的增强](CustomizeTags#formdata-validation)
+* **Data Validation**：SpringMVC提供JSR303支持，框架对此专门做了扩展设计，详见[对于Form/Data Validation的增强](CustomizeTags#wiki-formdata-validation)
 * **Tag Libs**: 应该说Struts标签支持还是比SpringMVC更加丰富和强大，借助Struts灵活的标签扩展支持，框架扩展设计[封装定制化UI标签](CustomizeTags)
 * **Dev Resource**：虽然熟悉SpringMVC的开发人员数量大有赶超Struts人员数量之势，但是熟悉Struts的人员数量依然处于主流位置
 * 最后，还得加上一条自私的理由：比起SpringMVC，自己更熟悉Struts
