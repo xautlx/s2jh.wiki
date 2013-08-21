@@ -41,7 +41,7 @@ JSP页面代码目录，如prototype\src\main\webapp\pages\biz\demo
 相关Entity、Dao、Service、Test等代码拷贝就位后，可以尝试做个基本的框架单元测试验证，
 如DemoServiceTest已生成了一个基本的数据保存和查询测试方法，只需简单的以Junit方式运行此单元测试代码即可，不出意外是能够正常运行结束并在Console看到相关日志和SQL语句信息
 
-* Web层Controller的Namespace声明
+* Web层Controller编码配置
 
 由于框架引入了[![link](images/link.gif)struts2-rest-plugin](http://struts.apache.org/development/2.x/docs/rest-plugin.html),
 所以其Web层控制器后缀采用以Controller结尾，如DemoController，而不是常规的Action结尾。
@@ -59,6 +59,8 @@ import lab.s2jh.core.annotation.MetaData;
 import org.apache.struts2.convention.annotation.Namespace;
 
 ```
+
+**提示**： 如果业务模块以单独的project方式定义，即maven新的依赖业务jar，则注意修改webapp工程资源目录的struts.xml中struts.convention.action.includeJars添加新的jar名称定义。
 
 * 关于基础数据配置说明
 
