@@ -8,7 +8,7 @@ Spring 3已经提供比较便捷的定时任务功能支持，如定时间隔及
 
 对于定时任务这部分，在框架中除了按照常规的Spring Asynchronous & Scheduling用法外，主要从以下层面进行封装扩展：
 
-* 框架主要基于Spring Scheduling与Quartz集成进行封装扩展
+* 框架主要基于Spring Scheduling与Quartz集成进行封装扩展,支持集群和非集群典型的定时运行模式
 * 提供一个BaseQuartzJobBean，所有Quartz Job统一继承此基类，便于统一定义处理、异常处理、日志记录等
 * 提供一个扩展SchedulerFactoryBean的任务加载机制，实现动态从数据库加载定时任务配置
 * 提供一个扩展LoggingJobHistoryPlugin的任务历史记录插件，异步方式把执行记录写入指定数据库表，并提供UI查看界面
@@ -36,6 +36,7 @@ Spring 3已经提供比较便捷的定时任务功能支持，如定时间隔及
 ## 用法介绍
 
 在showcase工程中,演示了如下几种定时任务用法,基本涵盖了企业应用比较典型的定时业务场景.
+
 参考配置文件 showcase\src\main\resources\service\spring-schedule.xml
 
 * 基于Spring Schedule XML配置的定时任务列表，适合定义在每台服务器节点执行并且无需日志记录、无需管理界面干预等功能支持的任务 
