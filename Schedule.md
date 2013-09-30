@@ -78,7 +78,6 @@ Spring 3已经提供比较便捷的定时任务功能支持，如定时间隔及
                 </bean>
             </list>
         </property>
-        <!-- 定时任务配置Service对象注入，自动获取数据库定时任务配置然后动态加载到Quartz Scheduler，并提供管理界面可动态实时更新以及立即执行等操作 -->
         <property name="jobBeanCfgService" ref="jobBeanCfgService" />
         <property name="runWithinCluster" value="false" />
     </bean>
@@ -117,7 +116,6 @@ Spring 3已经提供比较便捷的定时任务功能支持，如定时间隔及
                 </bean>
             </list>
         </property>
-        <!-- 定时任务配置Service对象注入，自动获取数据库定时任务配置然后动态加载到Quartz Scheduler，并提供管理界面可动态实时更新以及立即执行等操作 -->
         <property name="jobBeanCfgService" ref="jobBeanCfgService" />
         <property name="runWithinCluster" value="true" />
     </bean>
