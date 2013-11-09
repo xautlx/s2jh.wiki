@@ -36,7 +36,7 @@
     <td>X</td><td>struts2-jasperreports-plugin</td><td>2.3.X</td><td>Struts2与JasperReport集成插件</td><td>http://struts.apache.org/2.x/docs/jasperreports-plugin.html</td>
   </tr> 
   <tr>
-    <td>XXX</td><td>spring</td><td>3.1.X.RELEASE</td><td>Spring Framework</td><td>http://static.springsource.org/spring/docs/3.1.x/</td>
+    <td>XXX</td><td>spring</td><td>3.2.X.RELEASE</td><td>Spring Framework</td><td>http://static.springsource.org/spring/docs/3.1.x/</td>
   </tr> 
   <tr>
     <td>XXXXX</td><td>spring-data-jpa</td><td>1.2.0.RELEASE</td><td>Spring Data module to provide sophisticated support for JPA repositories</td><td>http://www.springsource.org/spring-data</td>
@@ -67,6 +67,9 @@
   </tr>    
   <tr>
     <td>XX</td><td>jasperreports</td><td>5.X</td><td>报表组件</td><td>http://jasperreports.sourceforge.net</td>
+  </tr>
+  <tr>
+    <td>XX</td><td>Quartz</td><td>2.2.X</td><td>定时任务支持组件</td><td>http://quartz-scheduler.org/</td>
   </tr>
   <tr>
     <td>XX</td><td>jackson</td><td>2.X</td><td>JSON序列化组件</td><td>http://jackson.codehaus.org/</td>
