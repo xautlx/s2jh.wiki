@@ -4,4 +4,4 @@
 
 Travis CI平台本项目构建详细情况请访问参考：https://travis-ci.org/xautlx/s2jh
 
-SVN/GIT、Maven、Nexus、Jenkins
+TODO: SVN/GIT、Maven、Nexus、Jenkins
