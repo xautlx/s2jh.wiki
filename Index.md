@@ -16,6 +16,7 @@
 
 ## Quick Start
 
+* [About License](License) - 关于开源的一点点说明
 * [Snapshot View](Snapshot) - 浏览典型UI截图，大致了解开发框架特性
 * [Executable War](ExecutableWAR) - 下载独立运行封装包(75M左右)，本地一键快速启动运行应用
 
