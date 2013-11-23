@@ -69,7 +69,11 @@ import org.apache.struts2.convention.annotation.Namespace;
 
 为了简化初始化配置，prototype默认依然采用H2嵌入数据库方式，
 可以自行根据项目需要修改prototype\src\main\resources\context\spring-profiles.xml使用其他数据库。
-更换数据库注意把<jdbc:script location="classpath*:sql/ddl/quartz/tables_h2.sql" encoding="UTF-8" />的tables_h2.sql修改成对应其他数据库脚本，
+更换数据库注意把
+```
+<jdbc:script location="classpath*:sql/ddl/quartz/tables_h2.sql" encoding="UTF-8" />
+```
+的tables_h2.sql修改成对应其他数据库脚本，
 Quartz支持的数据库脚本清单在common-service\src\main\resources\sql\ddl\quartz目录下。
 
 
