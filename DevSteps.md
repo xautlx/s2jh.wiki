@@ -75,6 +75,7 @@ import org.apache.struts2.convention.annotation.Namespace;
 ```
 的tables_h2.sql修改成对应其他数据库脚本，
 Quartz支持的数据库脚本清单在common-service\src\main\resources\sql\ddl\quartz目录下。
+同时，Quartz提供一系列特定数据库的driver delegate，具体支持列表可打开quartz的jar文件的目录org.quartz.impl.jdbcjobstore或根据官方文档设定项目quartz-cluster.properties中org.quartz.jobStore.driverDelegateClass参数值。
 
 
 
