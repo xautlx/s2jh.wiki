@@ -1,7 +1,8 @@
 ## 联系方式
 
-E-Mail: xautlx@hotmail.com
+E-Mail: xautlx@hotmail.com  
 
+为了便于问题跟踪，Issue类问题请勿发送邮件询问，请在线 https://github.com/xautlx/s2jh/issues 提交Issue，我会自动收到通知邮件并抽时间尽快回复处理。
 
 ### 主要技能
 
