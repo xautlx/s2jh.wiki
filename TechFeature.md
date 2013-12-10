@@ -31,6 +31,11 @@
 详见开发框架common-service的src/main/resources/META-INF/resources目录即一目了然，终于可以优雅的jar文件方式提供组件分发了。
 当然如果你的项目应用服务器版本较低不支持这个特性也不用急，只需简单把resources目录下相关文件直接拷贝到常规的webapp目录下就行了。
 
+假如你也想类似common-service工程添加一个自己的模块化service工程，使Controller、JSP、其他静态资源等能被Struts或容器识别，请注意在webapp工程中的struts.xml中添加扫描组件包含jars定义，如：
+```
+<constant name="struts.convention.action.includeJars" value=".*common-service.*,.*bpm-service.*,.*_wl_cls_gen.*" />
+```
+
 **JavaScript/CSS Compressor**: 选择[![link](images/link.gif)YUI Compressor](http://developer.yahoo.com/yui/compressor/)。
 并结合yuicompressor-maven-plugin实现构建过程对JS、CSS文件进行minify compressor处理。
 这样有个好处是整个开发过程本地加载都是未经压缩处理的原始文件内容方便进行Debug问题对比分析，之后由[Continuous Integration持续集成服务](CI)自动化处理相关资源优化，实现开发效率和运行效率的兼顾。
