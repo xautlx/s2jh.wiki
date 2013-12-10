@@ -60,8 +60,10 @@ import org.apache.struts2.convention.annotation.Namespace;
 
 ```
 
-**提示**： 如果业务模块以单独的project方式定义，即maven新的依赖业务jar，则注意修改webapp工程资源目录的struts.xml中struts.convention.action.includeJars添加新的jar名称定义。
-
+**提示**： 如果业务模块以单独的project方式定义，即maven新的依赖业务jar，则注意修改webapp工程资源目录的struts.xml中struts.convention.action.includeJars添加新的jar名称定义，如：
+```
+<constant name="struts.convention.action.includeJars" value=".*common-service.*,.*bpm-service.*,.*_wl_cls_gen.*" />
+```
 * 关于基础数据配置说明
 
 **提示说明**：框架默认使用H2数据库配置，如果换成其他类型数据库，别忘了在工程的pom.xml中添加相应的JDBC Driver定义，
