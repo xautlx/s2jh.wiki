@@ -3,3 +3,5 @@
 * 主站： https://github.com/xautlx/s2jh，文档：https://github.com/xautlx/s2jh/wiki/Index
 
 * 主站：http://git.oschina.net/xautlx/s2jh，文档：http://git.oschina.net/xautlx/s2jh/wikis/Index
+
+* 项目推广主页：http://www.oschina.net/p/s2jh，个人空间：http://my.oschina.net/s2jh
