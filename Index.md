@@ -8,6 +8,10 @@
 
 > **提示**：为了方便用户区分链接资源是外部和内部，文档特别以![link](images/link.gif)标识：链接前面有此图标说明是外部链接，如果你已经熟悉相关概念可以忽略点击；没有此标识说明是文档内部链接，建议点击访问以完整查阅项目文档。
 
+本项目同步更新至 https://github.com/xautlx/s2jh 和 http://git.oschina.net/xautlx/s2jh 两个资源库站点
+
+由于GitHub在国内访问比较慢而且不稳定，建议大家优先访问  **http://git.oschina.net/xautlx/s2jh**
+
 ## Features
 
 * 面向主流企业级WEB应用系统的界面和常用基础功能设计实现
