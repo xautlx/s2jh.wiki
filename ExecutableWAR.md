@@ -17,7 +17,7 @@
 * 默认设置Jetty运行端口号为8080(如Oracle XE可能会使用此端口)， 可修改quickstart.bat中参数调整
 * H2数据库采用缺省端口号，如果有运行H2实例，请先行关闭
 
-之后运行s2jh/prototype/startup.bat，会在当前目录下创建work目录，解压或拷贝一系列相关war文件和jar文件，直到控制台无错误异常，显示到“INFO:oejs.AbstractConnector:Started SelectChannelConnector@0.0.0.0:8080”，则说明应用已启动完毕。
+之后直接运行  s2jh/prototype/runtime/startup.bat ，会在当前目录下创建work目录，解压或拷贝一系列相关war文件和jar文件，直到控制台无错误异常，显示到“INFO:oejs.AbstractConnector:Started SelectChannelConnector@0.0.0.0:8080”，则说明应用已启动完毕。
 
 至此浏览器访问( **强烈建议使用FireFox最新版浏览器，其他浏览器可能出现样式问题** )：http://localhost:8080/prototype/ 即可全功能访问开发框架样例应用。
 
