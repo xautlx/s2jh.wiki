@@ -103,33 +103,20 @@
     <th>重要程度</th><th>技术组件</th><th>版本号</th><th>组件描述</th><th>参考资料</th>
   </tr>
   <tr>
-    <td>XXXXX</td><td>bootstrap</td><td>2.2.2</td><td>CSS样式框架组件</td><td>http://twitter.github.io/bootstrap/</td>
+    <td>XXXXX</td><td>bootstrap</td><td>3.X</td><td>CSS样式框架组件</td><td>http://twitter.github.io/bootstrap/</td>
   </tr>  
   <tr>
-    <td>XXXXX</td><td>jquery</td><td>1.7.2</td><td>基础Javascript类库组件</td><td>http://jquery.com/</td>
+    <td>XXXXX</td><td>jquery</td><td>1.10.X</td><td>基础Javascript类库组件</td><td>http://jquery.com/</td>
   </tr>
   <tr>
-    <td>XXX</td><td>jquery-ui</td><td>1.10.0</td><td>JQeryu UI套件</td><td>http://api.jqueryui.com/</td>
+    <td>XXXXX</td><td>jquery-validation</td><td>1.11.X</td><td>客户端Form表单校验组件</td><td>http://bassistance.de/jquery-plugins/jquery-plugin-validation/</td>
   </tr>
   <tr>
-    <td>XX</td><td>jquery.layout</td><td>1.2.0</td><td>Layout布局组件</td><td>http://layout.jquery-dev.net/</td>
-  </tr> 
-  <tr>
-    <td>XXXXX</td><td>jquery-validation</td><td>1.10.0</td><td>客户端Form表单校验组件</td><td>http://bassistance.de/jquery-plugins/jquery-plugin-validation/</td>
-  </tr>
-  <tr>
-    <td>XXXX</td><td>jquery-jqGrid</td><td>4.5.2</td><td>Grid表格组件</td><td>http://www.trirand.com/blog/</td>
+    <td>XXXX</td><td>jquery-jqGrid</td><td>4.5.X</td><td>Grid表格组件</td><td>http://www.trirand.com/blog/</td>
   </tr>  
-  <tr>
-    <td>XX</td><td>My97DatePicker</td><td>4.8.Beta2</td><td>日历选取组件</td><td>http://www.my97.net/</td>
-  </tr>
   <tr>
     <td>XXX</td><td>jquery-ztree</td><td>3.5</td><td>Tree树形组件</td><td>http://zTree.me/</td>
-  </tr>
-  <tr>
-    <td>XXX</td><td>jquery-ext</td><td></td><td>对相关JQuery插件的定制化扩展</td>
-    <td>详见common-service\src\main\resources\META-INF\resources\components\jquery-ext各JS文件</td>
-  </tr>                  
+  </tr>                 
 </table>
 
 ## 工具类组件
@@ -142,13 +129,13 @@
     <td>XXX</td><td>JDK</td><td>JDK6</td><td></td><td>http://www.oracle.com/technetwork/java/javase/downloads/index.html</td>
   </tr>  
   <tr>
-    <td>XXX</td><td>Spring Tool Suite</td><td>3.1.X.RELEASE</td><td>Eclipse IDE</td><td>http://www.springsource.org/sts</td>
+    <td>XXX</td><td>Spring Tool Suite</td><td>3.4.X.RELEASE</td><td>Eclipse IDE</td><td>http://www.springsource.org/sts</td>
   </tr>
   <tr>
     <td>XXX</td><td>iReport</td><td>5.X</td><td>JasperReport报表可视化设计工具</td><td>http://community.jaspersoft.com/project/ireport-designer</td>
   </tr>  
   <tr>
-    <td>X</td><td>apache-maven</td><td>3.0.4</td><td>依赖配置管理工具</td><td>http://maven.apache.org/index.html</td>
+    <td>X</td><td>apache-maven</td><td>3.X</td><td>依赖配置管理工具</td><td>http://maven.apache.org/index.html</td>
   </tr>
   <tr>
     <td>XX</td><td>maven repository</td><td></td><td>maven本地资源库打包，免去全部重新从网上下载的过程</td><td>http://search.maven.org/</td>
