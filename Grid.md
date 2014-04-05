@@ -11,19 +11,14 @@
 
 ### 快速过滤查询
 
-组件上方的快速过滤查询区域，可以实现对列数据方便快速的过程查询，支持常见的三种输入类型：
+组件上方的快速过滤查询区域，可以实现对列数据方便快速的过程查询，点击左侧小三角可以切换过滤条显示控制。
+支持常见的三种输入类型：
 
 * 文本框： 可以快速输入文本、数字等查询条件
-
-![grid-filter-input](images/grid-filter-input.gif)
-
 * 下拉框：可以对于一些枚举类型数据以下拉框选取方式快速过滤查询
-
-![grid-filter-select](images/grid-filter-select.gif)
-
 * 日期选取组件：日期类型数据快速选取查询
 
-![grid-filter-date](images/grid-filter-date.gif)
+![grid-filter-toolbar](images/grid-filter-toolbar.gif)
 
 除此，点击各查询输入组件左侧的操作符链接即可快速切换查询类型，各列会根据列数据类型或用户定义动态显示可选的查询类型：
 
@@ -38,11 +33,26 @@
 
 ### 主要操作按钮
 
-![grid-filter-buttons](images/grid-filter-buttons.gif)
+在不同的功能页面，工具条操作按钮有所差异，包含一系列图标按钮、下拉列表、右键菜单等组合，具体含义可鼠标移动上方查看提示信息了解功能含义。
 
-从左至右依次说明：
+![grid-filter-buttons](images/grid-filter-buttons1.gif)
+![grid-filter-buttons](images/grid-filter-buttons2.gif)
+![grid-filter-buttons](images/grid-filter-buttons3.gif)
+![grid-filter-buttons](images/grid-filter-buttons4.gif)
+![grid-filter-buttons](images/grid-filter-buttons5.gif)
 
-* 添加按钮：点击出现数据新增界面；
+以下大致按照从左至右的顺序，介绍一下主要操作按钮：
+
+* 下拉按钮组： 提供一些基础功能和业务功能列表，与右键菜单基本是同步的；下拉按钮组列表一般会有个基本的分隔划分原则：无需选取的按钮一组，单选行项的业务功能一组，多选行项的业务功能一组。
+
+* 常用功能按钮：紧随下拉按钮组之后是一些常用功能按钮，可以定制化把一些常用的业务功能按钮从下拉按钮组挑选出来放置于此方便用户快速直接点击；
+
+* 收缩显示模式：一般情况下表格会自动计算各列合适宽度以刚好显示在表格数据区域，
+但在表格列较多或显示宽度较窄的情况下，无法比较整齐的显示所有列数据，会自动以扩展模式显示出现横向滚动条，需要用户通过拉动横向滚动条查看数据；
+但是如果用户还是希望以紧凑形式显示所有列数据，可以点击此按钮，表格将自动收缩显示数据。目前限制收缩后无法返回，需要整体刷新表格才能重新按照扩展模式显示。
+
+![grid-filter-zoomin](images/grid-filter-zoomin.gif)
+![grid-filter-zoomin](images/grid-filter-zoomin2.gif)
 
 * 删除按钮：删除选择数据；
 
