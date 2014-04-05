@@ -17,14 +17,12 @@
 
 **MVC Framework**: 在Spring MVC横行的时代，依旧选择了Struts2，详见 [Spring MVC vs Struts](MVC)
 
-**Javascript Framework**: 像ExtJS、easyUI等这样的UI套件以其风格统一、功能强大而吸引人，
-但是其较高的学习成本、潜在的技术绑架风险以及或多或少的收费License，对于面向开源的企业应用开发框架，自己更倾向于合理选择不同的UI组件进行整合，
-并且还有个好处，更便于不同Javascript组件的各自增强扩展，对于企业应用来说，有些稀奇古怪的个性化需求为UI组件的可扩展性提出了更灵活开发的要求。
-为此[![link](images/link.gif)JQuery](http://www.jquery.com)以及系列开源JQuery Plugins插件也就成了目前主流的选择。
-为了使用的便捷或支持一些特定的企业应用业务需求，框架对诸如JQuery UI、jqGrid、JQuery Validation等组件做了一定扩展封装。
+**Javascript Framework**: 大量JQuery、Bootstrap等相关的Javascript插件整合应用。
+
+**Chart/Plot: 对于一些客户需要很炫的在线图表功能，虽然Flash不失为一个选择，但是更倾向于类似[![link](images/link.gif)JQuery Flot](http://www.flotcharts.org/)这样的Javascript插件。
 
 **CSS Framework**： 最热火的[![link](images/link.gif)Twitter Bootstrap](http://twitter.github.com/bootstrap/)，提供了简便的布局能力和基本的页面美化。
-并结合lesscss-maven-plugin实现构建过程自动基于less文件定义生成对应css文件支持。详见common-service工程pom.xml中文件定义。
+并结合lesscss-maven-plugin实现构建过程自动基于less文件定义生成对应css文件支持。
 
 **Embedded Resource**： 为了组件封装的目的尝试把JS、CSS和JSP等文件以Jar方式加载，或许有人用过Struts2 Embedded JSP Plugin，
 不过如果你的项目的JEE Server(如Tomcat7+, Tomcat6不支持)支持新版的[![link](images/link.gif)Servlet3.0 JSR315规范](http://jcp.org/en/jsr/detail?id=315)那就方便了，直接把相关JS、CSS和JSP等文件放到Jar文件的META-INF/resources目录下即可，
@@ -59,9 +57,13 @@
 **[Security Framework](RBAC)**： 虽然现在Apache Shiro以其优雅简洁而越发引入关注，不过鉴于自己对[![link](images/link.gif)Spring Security](http://www.springsource.org/spring-security)多个项目的经验积累熟悉程度以及其功能强大的体验，
 而且现在也收编到SpringSource名门麾下，那就它了吧。验证码那自然是主流的[![link](images/link.gif)JCaptcha](http://jcaptcha.sourceforge.net/)，并进行一定程度的样式扩展定义。
 
-**Report Support**: 把Excel导出操作也看成是报表输出的一种常见形式，对此[![link](images/link.gif)Apache POI](http://poi.apache.org/)是少不了的，在此基础上还选择了[![link](images/link.gif)JXLS](http://jxls.sourceforge.net/)可以比较方便的以模板的形式进行Excel数据的导出导入操作，比起直接的POI API操作更简洁。
-对于更专业复杂的报表需求，那自然需要专业的报表引擎和工具来支持，框架选择自己熟悉的[![link](images/link.gif)JasperReport](http://community.jaspersoft.com/)及其可视化建模工具[![link](images/link.gif)iReport](http://community.jaspersoft.com/project/ireport-designer)，结合Struts集成、中文字体扩展、iReport设计工具等整合，基本可以解决大部分企业报表需求。
 
+**Report Support**: 把Excel导出操作也看成是报表输出的一种常见形式，对此[![link](images/link.gif)Apache POI](http://poi.apache.org/)是少不了的，在此基础上还选择了[![link](images/link.gif)JXLS](http://jxls.sourceforge.net/)可以比较方便的以模板的形式进行Excel数据的导出导入操作，比起直接的POI API操作更简洁。
+对于更专业复杂的报表需求，那自然需要专业的报表引擎和工具来支持，框架选择自己熟悉的[![link](images/link.gif)JasperReport](http://community.jaspersoft.com/)及其最新可视化建模工具[![link](images/link.gif)Jaspersoft Studio](http://community.jaspersoft.com/project/jaspersoft-studio)，结合Struts集成、中文字体扩展、设计工具等整合，基本可以解决大部分企业报表需求。
+同时可以再整合[![link](images/link.gif)JasperReports Server](http://community.jaspersoft.com/project/jasperreports-server)实现一整套报表设计和部署运行服务。
+
+**Workflow Support**: 整合集成最新的[![link](images/link.gif)Activiti](http://activiti.org/)工作流引擎，开发阶段采用Eclipse插件进行流程设计，
+借助部署activiti-explore实现在线的流程设计和管理；为了降低工作流与业务系统的耦合度，可以再借助activiti-rest以REST方式实现工作流引擎与业务流程的交互。
 
 ## DAO Layer
 

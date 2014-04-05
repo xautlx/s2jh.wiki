@@ -33,6 +33,7 @@
 
 * [Technical List](TechList) - 框架主要技术(Java/Web/Tool)组件列表介绍
 * [UI Design](UI) - UI交互界面设计说明
+* [Enhanced Grid](Grid) - 功能强大的Grid表格组件扩展增强
 * [Customize Tags](CustomizeTags) - 快速提高开发效率和UI一致性的扩展定制UI标签库
 * [Technical Features](TechFeature) - 主要技术选型和设计说明
 * [RoadMap](RoadMap) - 粗略的开发框架路线计划
