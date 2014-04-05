@@ -11,6 +11,22 @@
 * [报表功能展示](Report) - 基于JasperReport的报表功能展示
 * [Grid组件功能](Grid) - 功能强大丰富的表格Grid组件封装增强
 
+## 权限管理
+
+![function-privilege](images/function-privilege.gif)
+
+## 角色管理
+
+![function-role](images/function-role.gif)
+
+## 用户管理
+
+![function-user](images/function-user.gif)
+
+![function-user1](images/function-user1.gif)
+
+## 部门管理
+
 ## 菜单管理
 
 进行菜单管理配置：
@@ -19,9 +35,7 @@
 
 ## 参数配置
 
-系统参数管理配置，并且框架扩展了Spring属性数据加载，除了从.properties文件加载属性还自动从数据表中加载覆盖属性值，具体可参考DynamicPropertyPlaceholderConfigurer：
-
-![function-cfg](images/function-cfg.gif)
+系统参数管理配置，并且框架扩展了Spring属性数据加载，除了从.properties文件加载属性还自动从数据表中加载覆盖属性值，具体可参考DynamicConfigService;
 
 ## 数据字典
 
@@ -31,39 +45,28 @@
 
 ## 公告管理
 
-用于面向整个系统用户层面的公告信息发布：
+用于面向整个系统用户层面的公告信息发布;
 
-![function-pub-post](images/function-pub-post.gif)
+## 辅助管理
 
-![function-pub-post-list](images/function-pub-post-list.gif)
-
-## 辅助管理-缓存控制
-
-为了系统运行效率，系统会基于Hibernate和Spring的Cache支持尽可能缓存数据。
+缓存控制: 为了系统运行效率，系统会基于Hibernate和Spring的Cache支持尽可能缓存数据。
 此功能主要用于直接修改数据库数据后，通知缓存框架移除选取范围的缓存数据从而加载最新数据库数据。
 
-![function-util-cache](images/function-util-cache.gif)
-
-## 辅助管理-日志控制
-
-此功能主要用于在应用运行过程中动态修改Logger日志级别从而实现在线Debug调试系统日志信息以便实时进行一些线上问题分析排查。
+日志控制: 此功能主要用于在应用运行过程中动态修改Logger日志级别从而实现在线Debug调试系统日志信息以便实时进行一些线上问题分析排查。
 在调低日志级别问题排查完毕后，最好把日志级别调整会预设较高级别以避免大量日志信息影响系统运行效率。
 
-![function-util-logger](images/function-util-logger.gif)
+![function-util](images/function-util.gif)
 
 ## 错误日志
 
-基于Logback的DBAppender把系统Exception记录到数据库，提供前端UI方便直观的查看错误日志信息并进行处理记录：
-
-![function-error-log](images/function-error-log.gif)
+基于Logback的DBAppender把系统Exception记录到数据库，提供前端UI方便直观的查看错误日志信息并进行处理记录;
 
 ## 登录日志
 
-记录和查看用户登录、登出等信息：
-
-![function-login-log](images/function-login-log.gif)
+记录和查看用户登录、登出等信息;
 
 ## 调试功能
 
-在开发测试阶段，提供一些诸如“Struts配置”等辅助功能，一般在生产系统会屏蔽这些功能。
+在开发测试阶段，提供一些诸如“Struts配置”,“H2 Server管理服务”等辅助功能，一般在生产系统会屏蔽这些功能。
 
+![function-util](images/function-dev.gif)
