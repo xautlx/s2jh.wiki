@@ -11,6 +11,8 @@
 
 ![ui-layout](images/ui-layout.gif)
 
+![ui-layout2](images/ui-layout2.gif)
+
 ![ui-list](images/ui-list.gif)
 
 ![ui-edit](images/ui-edit.gif)
