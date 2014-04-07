@@ -1,13 +1,13 @@
 以下两个站点代码和文档同步更新，请自由选择一个访问速度较快的站点即可：
 
-同步镜像站点列表：
+### 同步镜像站点列表：
 
-### GitHub.com
+**GitHub.com**
 
 * 代码托管：  https://github.com/xautlx/s2jh 
 * 项目文档：  https://github.com/xautlx/s2jh/wiki/Index
 
-### OsChina.net
+**OsChina.net**
 
 * 代码托管：  http://git.oschina.net/xautlx/s2jh 
 * 项目文档：   http://git.oschina.net/xautlx/s2jh/wikis/Index
