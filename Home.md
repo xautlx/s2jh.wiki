@@ -2,18 +2,18 @@
 
 同步镜像站点列表：
 
-*** GitHub.com
+### GitHub.com
 
 * 代码托管：  https://github.com/xautlx/s2jh 
 * 项目文档：  https://github.com/xautlx/s2jh/wiki/Index
 
-*** OsChina.net
+### OsChina.net
 
 * 代码托管：  http://git.oschina.net/xautlx/s2jh 
 * 项目文档：   http://git.oschina.net/xautlx/s2jh/wikis/Index
 
-*** 项目推广主页： http://www.oschina.net/p/s2jh 
+### 项目推广主页： http://www.oschina.net/p/s2jh 
 
-*** 个人空间： http://my.oschina.net/s2jh
+### 个人空间： http://my.oschina.net/s2jh
 
-> 欢迎关注的朋友在各大项目推广平台以提问、分享、收藏、点赞、投票等多种形式推广支持项目，以便更多人共同关注、问题反馈、功能优化等，不断提升整个项目质量，彼此共同受益。
+> 欢迎关注的朋友在各大项目推广平台以提问、分享、收藏、点赞、投票等多种形式推广支持项目，以便更多人共同关注、问题反馈、功能优化等，促进整个项目质量不断提升
