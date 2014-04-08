@@ -4,7 +4,7 @@
 着重在如何把UI框架模板与业务功能有机的结合起来，提供更加友好的企业应用交互体验。
 因此直接引用使用了业界流行的商业UI模板框架，Metronic - Responsive Admin Dashboard Template：
 http://www.keenthemes.com/preview/index.php?theme=metronic_admin。
-此模板对于单个产品单用户的授权费用大致为20-30美元。如果你需要基于此框架进行产品开发，请注意自行购买对应模板使用授权许可。
+此模板对于单个产品单用户的授权费用大致为20-30美元。如果你考虑基于此框架进行产品开发，请注意自行购买对应模板使用授权许可。
 
 整体UI设计采用最新流行的 [![link](images/link.gif)Twitter Bootstrp](http://twitter.github.com/bootstrap/)风格，
 以及整合相关的Bootstrap和JQuery相关的UI插件。
