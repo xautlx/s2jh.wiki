@@ -112,7 +112,7 @@
     <td>XXXXX</td><td>jquery-validation</td><td>1.11.X</td><td>客户端Form表单校验组件</td><td>http://bassistance.de/jquery-plugins/jquery-plugin-validation/</td>
   </tr>
   <tr>
-    <td>XXXX</td><td>jquery-jqGrid</td><td>4.5.X</td><td>Grid表格组件</td><td>http://www.trirand.com/blog/</td>
+    <td>XXXX</td><td>jquery-jqGrid</td><td>4.6.X</td><td>Grid表格组件</td><td>http://www.trirand.com/blog/</td>
   </tr>  
   <tr>
     <td>XXX</td><td>jquery-ztree</td><td>3.5</td><td>Tree树形组件</td><td>http://zTree.me/</td>
