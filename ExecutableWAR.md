@@ -21,9 +21,11 @@
 
 至此浏览器访问(建议使用FireFox最新版浏览器)：http://localhost:8080/prototype/ 即可全功能访问开发框架样例应用。
 
-登录界面直接点击下方的开发测试登录快速入口“admin”链接即可已超级管理员访问系统。登录进入主界面后显示形如[功能主界面](Snapshot)。
+![ui-signin](images/ui-signin.gif)
 
-![quickstart](images/quickstart.gif)
+登录界面直接点击下方的开发测试登录快速入口“admin”链接即可已超级管理员访问系统。
+
+登录进入主界面后显示[框架应用主界面](UI)。
 
 ## Reference
 
