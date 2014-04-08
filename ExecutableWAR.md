@@ -29,6 +29,6 @@
 
 ## Reference
 
-prototype工程目录下的pom.xml中包含一个standalone的profile定义，可以Maven运行：mvn install -Pstandalone，可在target目录下生成完整prototype-standalone.war和增量prototype-1.0.0-simplified.war两个文件。
+prototype工程目录下的pom.xml中包含一个standalone的profile定义，可以Maven运行：mvn install -Pstandalone，可在target目录下生成完整prototype-standalone.war和增量prototype-simplified.war两个文件。
 
 命令行执行：java -jar prototype-standalone.war -Dport=8080 也可以实现单文件独立启动运行模式。
