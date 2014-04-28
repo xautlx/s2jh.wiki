@@ -12,7 +12,7 @@
 
 ## IDE： Spring Tool Suite 3.5 based on Eclipse 4.3.X
 
-（Spring Tool Suite）STS3.5参考下载地址：http://spring.io/tools/sts/all，理论上Eclipse系列IDE应该都能正常导入使用。 
+（Spring Tool Suite）STS3.5参考下载地址： http://spring.io/tools/sts/all  ，理论上Eclipse系列IDE应该都能正常导入使用。 
 
 STS3.5中基本上预装集成了大部分常用插件，如Spring系列，GIT等，同时还包含一个vfabric-tc-server，直接作为WEB应用开发部署Server，不用再单独下载配置Tomcat了。
 
@@ -77,6 +77,11 @@ STS自带一个基于Tomcat的vfabric-tc-server，可以直接用于开发调试
 之后启动Server ,查看Console会看到一系列数据库DDL和DML语句，最终启动运行完成大致如下图：
 
 ![dev_cfg_init](images/dev_cfg_init2.png)
+
+提示：H2数据库以文件方式运行（具体H2数据文件路径可通过在启动日志中搜索“Using H2 EmbeddedFileDatabase:”对应行内容)
+，只需初始化一次即可，因此初始化启动之后下次启动Server之前最好改回关闭初数据库始化参数jdbc.initialize.database.enable=false。
+
+如H2文件路径信息：Using H2 EmbeddedFileDatabase: /home/java/h2/prototype, 此/home/java/h2/prototype是文件前缀信息不是目录，其总/home/java/h2才是一个具体文件目录，如果在试用样列应用过程随意乱修改数据把应用搞乱了而希望重新初始化数据库，只需把/home/java/h2目录下所有prototype为前缀的文件删除，并重新设置jdbc.initialize.database.enable=true运行Server即可。
 
 ## 浏览器访问Web应用
 
