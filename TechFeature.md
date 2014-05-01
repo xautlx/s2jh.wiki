@@ -19,7 +19,7 @@
 
 **Javascript Framework**: 大量JQuery、Bootstrap等相关的Javascript插件整合应用。
 
-**Chart/Plot: 对于一些客户需要很炫的在线图表功能，虽然Flash不失为一个选择，但是更倾向于类似[![link](images/link.gif)JQuery Flot](http://www.flotcharts.org/)这样的Javascript插件。
+**Chart/Plot**: 对于一些客户需要很炫的在线图表功能，虽然Flash不失为一个选择，但是更倾向于类似[![link](images/link.gif)JQuery Flot](http://www.flotcharts.org/)这样的Javascript插件。
 
 **CSS Framework**： 最热火的[![link](images/link.gif)Twitter Bootstrap](http://twitter.github.com/bootstrap/)，提供了简便的布局能力和基本的页面美化。
 并结合lesscss-maven-plugin实现构建过程自动基于less文件定义生成对应css文件支持。
