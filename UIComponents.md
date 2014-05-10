@@ -54,29 +54,36 @@ UI组件部分的设计主要基于JQuery/Bootstrap及相关插件，在尽量�
 
 # 全局属性
 
-```
-
 <table>
   <tr>
     <td>WEB_ROOT</td><td>当前Web应用ContextPath的JS变量</td><td></td><td>一般用于JS代码中组装URL</td>
   </tr>
 </table>  
 
-```
-
 # Grid组件
 
 框架基于jqGrid插件做了比较深层次的扩展，可点击 [Enhanced Grid](Grid) 查看有关组件的概要说明。
 
-
 扩展属性列表：
 
 <table>
-  <tr>
-    <td>editurl</td><td>Inline保存数据提交请求URL</td><td>editurl : WEB_ROOT + "/auth/user!doSave"</td><td></td>
-    <td>delurl</td><td>Inline删除数据提交请求URL</td><td>delurl : WEB_ROOT + "/auth/user!doDelete",</td><td></td>
-    <td>fullediturl</td><td>新开Tab显示表单编辑界面的请求URL</td><td>fullediturl: WEB_ROOT + "/auth/user!inputTabs"</td><td>如果定义此属性，则双击表格行项触发此操作;如果对象编辑比较简单能够在Grid完成所有编辑，则无须定义此属性则双击触发表格行项编辑</td>
-     
+   <tr>
+      <td>editurl</td>
+      <td>Inline保存数据提交请求URL</td>
+      <td>editurl : WEB_ROOT + "/auth/user!doSave"</td>
+      <td></td>
+   </tr>
+   <tr>
+      <td>delurl</td>
+     <td>Inline删除数据提交请求URL</td>
+     <td>delurl : WEB_ROOT + "/auth/user!doDelete",</td>
+     <td></td>
+   </tr>
+   <tr>
+     <td>fullediturl</td>
+     <td>新开Tab显示表单编辑界面的请求URL</td>
+     <td>fullediturl: WEB_ROOT + "/auth/user!inputTabs"</td>
+     <td>如果定义此属性，则双击表格行项触发此操作;如果对象编辑比较简单能够在Grid完成所有编辑，则无须定义此属性则双击触发表格行项编辑</td>
   </tr>
 </table>  
 
