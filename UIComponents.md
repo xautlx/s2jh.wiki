@@ -52,17 +52,55 @@ UI组件部分的设计主要基于JQuery/Bootstrap及相关插件，在尽量�
 
 以下组件说明主要对框架扩展的一些属性进行说明，插件本身的相关标准属性和用法请直接参考对应组件的官方文档或网上用法资料。
 
+# 全局属性
+
+```
+
+<table>
+  <tr>
+    <td>WEB_ROOT</td><td>当前Web应用ContextPath的JS变量</td><td></td><td>一般用于JS代码中组装URL</td>
+  </tr>
+</table>  
+
+```
+
+# Grid组件
+
+框架基于jqGrid插件做了比较深层次的扩展，可点击 [Enhanced Grid](Grid) 查看有关组件的概要说明。
+
+
+扩展属性列表：
+
+<table>
+  <tr>
+    <td>editurl</td><td>Inline保存数据提交请求URL</td><td>editurl : WEB_ROOT + "/auth/user!doSave"</td><td></td>
+    <td>delurl</td><td>Inline删除数据提交请求URL</td><td>delurl : WEB_ROOT + "/auth/user!doDelete",</td><td></td>
+    <td>fullediturl</td><td>新开Tab显示表单编辑界面的请求URL</td><td>fullediturl: WEB_ROOT + "/auth/user!inputTabs"</td><td>如果定义此属性，则双击表格行项触发此操作;如果对象编辑比较简单能够在Grid完成所有编辑，则无须定义此属性则双击触发表格行项编辑</td>
+     
+  </tr>
+</table>  
+
 # Tab标签组件
+
+```
 
 <div class="tabbable tabbable-custom tabbable-secondary">
     <ul class="nav nav-tabs">
         <li class="tools pull-right"><a href="javascript:;" class="btn default reload"><i class="fa fa-refresh"></i></a></li>
         <li class="active"><a data-toggle="tab"
             href="${base}/auth/user!edit?id=<s:property value='#parameters.id'/>&clone=<s:property value='#parameters.clone'/>">基本信息</a></li>
-        <li><a data-toggle="tab" data-tab-disabled="<s:property value='%{!persistentedModel}'/>"
+        <li><a data-toggle="tab" datia-tab-disabled="<s:property value='%{!persistentedModel}'/>"
             href="${base}/auth/user!roles?id=<s:property value='#parameters.id'/>">角色关联</a></li>
         <li><a data-toggle="tab" data-tab-disabled="<s:property value='%{!persistentedModel}'/>"
             href="${base}/auth/user!privileges?id=<s:property value='#parameters.id'/>">权限汇总</a></li>
     </ul>
 </div>
+
+```
+
+扩展属性列表：
+
+* data-tab-disabled : Disable当前标签项。主要用在添加数据时控制只有第一个标签项可用其余禁用，在第一个标签项保存后自动刷新整个Tab其余标签项可用。
+
+# 
 
