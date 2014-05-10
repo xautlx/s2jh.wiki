@@ -50,9 +50,9 @@ UI组件部分的设计主要基于JQuery/Bootstrap及相关插件，在尽量�
 
 ## 主要UI组件介绍说明
 
-以下组件说明主要对框架扩展的一些属性进行说明，插件本身的相关标准属性和用法请直接参考对应组件的官方文档或网上用法资料。文档只是扩展属性简要说明，具体用法可以通过属性搜索JS和JSP文件了解细节。
+以下组件说明主要对框架扩展的一些属性进行说明，插件本身的相关标准属性和用法请直接参考对应组件的官方文档或网上用法资料。文档目的是初步指导开发之用，除非必要不再对每个组件截图，建议直接运行应用实际体验各UI组件效果。文档只是扩展属性简要说明，具体用法可以通过属性搜索JS和JSP文件了解细节。
 
-# 全局属性
+### 全局属性
 
 <table>
   <tr>
@@ -63,7 +63,7 @@ UI组件部分的设计主要基于JQuery/Bootstrap及相关插件，在尽量�
   </tr>
 </table>  
 
-# Grid组件
+### Grid组件
 
 框架基于jqGrid插件做了比较深层次的扩展，可点击 [Enhanced Grid](Grid) 查看有关组件的概要说明。
 
@@ -90,7 +90,7 @@ UI组件部分的设计主要基于JQuery/Bootstrap及相关插件，在尽量�
   </tr>
 </table>  
 
-# Tab标签组件
+### Tab标签组件
 
 ```
 
@@ -114,11 +114,50 @@ UI组件部分的设计主要基于JQuery/Bootstrap及相关插件，在尽量�
   <tr>
     <td>data-tab-disabled</td>
     <td>Disable当前标签项</td>
-    <td><li><a data-toggle="tab" datia-tab-disabled="<s:property value='%{!persistentedModel}'/>"
-            href="${base}/auth/user!roles?id=<s:property value='#parameters.id'/>">角色关联</a></li></td>
+    <td></td>
     <td>主要用在添加数据时控制只有第一个标签项可用其余禁用，在第一个标签项保存后自动刷新整个Tab其余标签项可用。</td>
   </tr>
 </table>  
 
-# 
+### 日历选取组件
 
+```
+
+<s3:datetextfield name="accountExpireTime" />           
+
+```
+
+Struts标签扩展属性列表：    
+
+<table>
+  <tr>
+    <td>format</td>
+    <td>显示和选取格式</td>
+    <td>format="yyyy-MM"</td>
+    <td>日期格式，支持几个预定义格式属性值：date=yyyy-MM-dd, timestamp=yyyy-MM-dd HH:mm:ss 其余则按照 @see DateFormat 提供格式字符串即可</td>
+  </tr>
+  <tr>
+    <td>current</td>
+    <td>默认初始化为当前时间</td>
+    <td>current="true"</td>
+    <td>在通过OGNL未获取到对应的日期值的情况下，是否默认初始化为当前系统时间</td>
+  </tr>
+  <tr>
+    <td>offset</td>
+    <td>时间偏移</td>
+    <td>offset=“+30d”</td>
+    <td>基于当前日期的一个偏差值，格式示例：+30d:当前30天之后，-1m：当前一个月之前，+1y: 当前1年之后。
+    一般用在查询表单时间段查询初始化一个合理的默认区间段</td>
+  </tr>
+</table>  
+
+JS扩展属性列表：
+
+<table>
+  <tr>
+    <td>data-timepicker</td>
+    <td>时间选取格式</td>
+    <td>data-timepicker=“true”</td>
+    <td>默认组件按照年月日格式，添加此属性则支持十分秒选取</td>
+  </tr>
+</table>  
