@@ -85,7 +85,7 @@ STS自带一个基于Tomcat的vfabric-tc-server，可以直接用于开发调试
 
 ## 浏览器访问Web应用
 
-启动最新版本的FireFox或Chrome或IE8+浏览器，访问：http://localhost:8080/prototype/  ， 出现如下图所示，无需输入登录信息直接点击下方的测试入口admin入口链接即可进入系统主界面：
+启动最新版本的FireFox或Chrome或IE8+浏览器，访问：http://localhost:8080/s2jh/  ， 出现如下图所示，无需输入登录信息直接点击下方的测试入口admin入口链接即可进入系统主界面：
 
 ![dev_cfg_signin](images/dev_cfg_signin.png)
 
