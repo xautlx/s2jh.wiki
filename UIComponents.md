@@ -27,6 +27,8 @@ UI组件部分的设计主要基于JQuery/Bootstrap及相关插件，在尽量�
  
  示例：   
     
+```    
+
     @MetaData(value = "电子邮件", tooltips = "可用于用户自助找回密码，接收系统通知等")
     private String email;
     
@@ -41,6 +43,8 @@ UI组件部分的设计主要基于JQuery/Bootstrap及相关插件，在尽量�
     public String getSigninid() {
         return signinid;
     }
+
+```
     
 ![ui-validation](images/ui-validation.png)
 
