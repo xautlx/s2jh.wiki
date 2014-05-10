@@ -50,13 +50,16 @@ UI组件部分的设计主要基于JQuery/Bootstrap及相关插件，在尽量�
 
 ## 主要UI组件介绍说明
 
-以下组件说明主要对框架扩展的一些属性进行说明，插件本身的相关标准属性和用法请直接参考对应组件的官方文档或网上用法资料。
+以下组件说明主要对框架扩展的一些属性进行说明，插件本身的相关标准属性和用法请直接参考对应组件的官方文档或网上用法资料。文档只是扩展属性简要说明，具体用法可以通过属性搜索JS和JSP文件了解细节。
 
 # 全局属性
 
 <table>
   <tr>
-    <td>WEB_ROOT</td><td>当前Web应用ContextPath的JS变量</td><td></td><td>一般用于JS代码中组装URL</td>
+    <td>WEB_ROOT</td>
+    <td>当前Web应用ContextPath的JS变量</td>
+    <td></td>
+    <td>一般用于JS代码中组装URL</td>
   </tr>
 </table>  
 
@@ -107,7 +110,15 @@ UI组件部分的设计主要基于JQuery/Bootstrap及相关插件，在尽量�
 
 扩展属性列表：
 
-* data-tab-disabled : Disable当前标签项。主要用在添加数据时控制只有第一个标签项可用其余禁用，在第一个标签项保存后自动刷新整个Tab其余标签项可用。
+<table>
+  <tr>
+    <td>data-tab-disabled</td>
+    <td>Disable当前标签项</td>
+    <td><li><a data-toggle="tab" datia-tab-disabled="<s:property value='%{!persistentedModel}'/>"
+            href="${base}/auth/user!roles?id=<s:property value='#parameters.id'/>">角色关联</a></li></td>
+    <td>主要用在添加数据时控制只有第一个标签项可用其余禁用，在第一个标签项保存后自动刷新整个Tab其余标签项可用。</td>
+  </tr>
+</table>  
 
 # 
 
