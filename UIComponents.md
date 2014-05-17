@@ -134,7 +134,7 @@ Struts标签扩展属性列表：
     <td>format</td>
     <td>显示和选取格式</td>
     <td>format="yyyy-MM"</td>
-    <td>日期格式，支持几个预定义格式属性值：date=yyyy-MM-dd, timestamp=yyyy-MM-dd HH:mm:ss 其余则按照 @see DateFormat 提供格式字符串即可</td>
+    <td>日期格式，支持几个预定义格式属性值：date=yyyy-MM-dd, timestamp=yyyy-MM-dd HH:mm:ss 其余则按照 DateFormat 提供格式字符串即可</td>
   </tr>
   <tr>
     <td>current</td>
@@ -158,6 +158,6 @@ JS扩展属性列表：
     <td>data-timepicker</td>
     <td>时间选取格式</td>
     <td>data-timepicker=“true”</td>
-    <td>默认组件按照年月日格式，添加此属性则支持十分秒选取</td>
+    <td>默认组件按照年月日格式，添加此属性则支持时分秒选取</td>
   </tr>
 </table>  
