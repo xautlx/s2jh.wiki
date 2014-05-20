@@ -42,7 +42,7 @@ TODO 基于JQuery Flot的销售趋势图，折线图/饼状图/柱状图等
 
 * 支持多种格式导出，如PDF，Excel等
 
-![rpt-export](images/rpt-export.png)
+![rpt-export1](images/rpt-export1.png)
 
 * 导出到Excel文件，以便线下自由编辑使用
 
