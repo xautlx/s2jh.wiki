@@ -40,7 +40,7 @@ TODO 基于JQuery Flot的销售趋势图，折线图/饼状图/柱状图等
 
 ![rpt-xedit](images/rpt-xedit.png)
 
-* 支持多种格式导出，如PDF，Excel等
+* 点击左上角的保存按钮，支持多种格式导出，如PDF，Excel等
 
 ![rpt-export1](images/rpt-export1.png)
 
