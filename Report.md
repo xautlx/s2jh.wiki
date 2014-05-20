@@ -6,9 +6,9 @@
 
 **JasperReport**: JasperReport通过多种组合工具可以支持绝大部分不同层面的企业报表需求：
 
-* ![link](images/link.gif) Jaspersoft Studio ](http://community.jaspersoft.com/project/jaspersoft-studio) : 便捷的可视化报表设计IDE工具
-* ![link](images/link.gif) JasperReports Library ](http://community.jaspersoft.com/project/jasperreports-library) : 以组件模式嵌入Web应用生成报表
-* ![link](images/link.gif) JasperReports Server ](http://community.jaspersoft.com/project/jasperreports-server) : 以独立模式部署/管理/运行报表服务，一般用于大型企业系统提供灵活和全面的独立报表服务
+* ![link](images/link.gif)Jaspersoft Studio](http://community.jaspersoft.com/project/jaspersoft-studio) : 便捷的可视化报表设计IDE工具
+* ![link](images/link.gif)JasperReports Library](http://community.jaspersoft.com/project/jasperreports-library) : 以组件模式嵌入Web应用生成报表
+* ![link](images/link.gif)JasperReports Server](http://community.jaspersoft.com/project/jasperreports-server) : 以独立模式部署/管理/运行报表服务，一般用于大型企业系统提供灵活和全面的独立报表服务
 
 **Applet**：一般报表/单据都涉及打印需求，尤其还涉及到像快递单这样的套打票据，需要精确控制打印尺寸和纸张方向等特性，一般单纯的浏览器客户端无法提供这些特性，一些常见的解决方案是包括借助额外的C/S程序或者ActiveX浏览器控件等。JasperReport提供一个基于Applet的JRViewer组件，虽然基于Applet的实现方式也饱受诟病，包括需要用户机器安装JRE，下载一系列JAR组件，浏览器权限配置等，但是结合一些项目的经验和各方面因素综合考虑，在不考虑带宽等限制，一致的系统开发实施管理流程等，对于一般运行与企业内网的企业应用，采用Applet方案也算是个不错的选择。
 
