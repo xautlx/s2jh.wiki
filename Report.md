@@ -12,7 +12,7 @@
 
 **Applet**：一般报表/单据都涉及打印需求，尤其还涉及到像快递单这样的套打票据，需要精确控制打印尺寸和纸张方向等特性，一般单纯的浏览器客户端无法提供这些特性，一些常见的解决方案是包括借助额外的C/S程序或者ActiveX浏览器控件等。JasperReport提供一个基于Applet的JRViewer组件，虽然基于Applet的实现方式也饱受诟病，包括需要用户机器安装JRE，下载一系列JAR组件，浏览器权限配置等，但是结合一些项目的经验和各方面因素综合考虑，在不考虑带宽等限制，一致的系统开发实施管理流程等，对于一般运行与企业内网的企业应用，采用Applet方案也算是个不错的选择。
 
-框架采用JasperReport+Applet方式实现打印报表的在线预览/在线编辑/多格式数据导出/精确套打等常见业务需求。框架在JRViewer Applet基础上扩展，提供一个比较常见的个性需求：在预览界面，可以方便的在线修改相关数据，以便以修改后的数据直接打印或导出数据。另外，框架扩展做了报表的缓存和刷新检测处理，自动检测JasperReport的jrxml模板文件的时间戳，如果有更新则重新编译缓存报表文件，便于开发和生产环境的随时更新报表模板定义。
+框架采用JasperReport+Applet方式实现打印报表的在线预览/在线编辑/多格式数据导出/精确套打等常见业务需求。框架在JRViewer Applet基础上扩展，提供一个比较常见的个性需求：在预览界面，可以方便的 ** 在线修改相关数据 **，以便以修改后的数据直接打印或导出数据。另外，框架扩展做了 ** 报表的缓存和刷新检测处理 **，自动检测JasperReport的jrxml模板文件的时间戳，如果有更新则重新编译缓存报表文件，便于开发和生产环境的随时更新报表模板定义。
 
 ### 订单销售趋势图
 
@@ -28,7 +28,25 @@ TODO 基于JQuery Flot的销售趋势图，折线图/饼状图/柱状图等
 
 ![rpt-design](images/rpt-design.png)
 
+* 在业务界面集成
 
+![rpt-select](images/rpt-select.png)
+
+* 调用打印预览输出
+
+![rpt-preview](images/rpt-preview.png)
+
+* 在线修改可编辑属性（LinkType=XEdit）
+
+![rpt-xedit](images/rpt-xedit.png)
+
+* 支持多种格式导出，如PDF，Excel等
+
+![rpt-export](images/rpt-export.png)
+
+* 导出到Excel文件，以便线下自由编辑使用
+
+![rpt-export2](images/rpt-export2.png)
 
 ### （打印）销售发货单
 
