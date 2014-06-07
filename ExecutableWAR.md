@@ -19,7 +19,7 @@
 
 之后直接运行   **s2jh/prototype/runtime/startup.bat** ，会在当前目录下创建work目录，解压或拷贝一系列相关war文件和jar文件，直到控制台无错误异常，显示到“INFO:oejs.AbstractConnector:Started SelectChannelConnector@0.0.0.0:8080”，则说明应用已启动完毕。
 
-至此浏览器访问(建议使用FireFox最新版浏览器)：http://localhost:8080/prototype/ 即可全功能访问开发框架样例应用。
+至此浏览器访问(建议使用FireFox最新版浏览器)：http://localhost:8080/s2jh/ 即可全功能访问开发框架样例应用。
 
 ![ui-signin](images/ui-signin.gif)
 
