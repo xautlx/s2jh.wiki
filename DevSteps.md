@@ -89,8 +89,8 @@ prototype\src\main\resources\application.properties中有个jdbc.initialize.data
 配置为true则会把sql\data下面的相关sql脚本（此套SQL脚本应该比较通用，不过目前只在H2运行测试，其他类型数据库运行出现问题请自行微调）初始化运行，由于配置采用File存储运行H2，所以初始化动作一般只需要一次即可。
 因此如果第一次运行请修改设置为true，成功初始化数据后就可以改成false，避免每次启动运行server重复执行insert操作导致大量SQL异常。
 
-如果初始化运行使用系统后出现数据操作失误想恢复初始化数据，只需根据spring-profiles.xml文件中定义的<property name="databaseName" value="c:\\h2\\prototype" />，
-把c:\\h2\\prototype相关打头文件删除后再按照上述修改jdbc.initialize.database.enable参数重新运行server初始化数据即可。
+如果初始化运行使用系统后出现数据操作失误想恢复初始化数据，只需根据spring-profiles.xml文件中定义的<property name="databaseName" value="${user.dir}/h2/prototype" />，${user.dir}是当前登录用户目录，
+把${user.dir}/h2/prototype相关打头文件删除后再按照上述修改jdbc.initialize.database.enable参数重新运行server初始化数据即可。
 
 * 部署运行进行基本的CRUD功能访问验证
 
@@ -98,7 +98,7 @@ prototype\src\main\resources\application.properties中有个jdbc.initialize.data
 
 将WebApp工程部署到Eclipse Server中，注意配置Server时要采用TC Server或Tomcat的7以上版本才能支持Servlet3规范，具体解释说明请参考[技术特性](TechFeature)中**Embedded Resource**章节。
 
-启动Server成功运行后，打开浏览器建议FireFox，访问：http://localhost:8080/prototype/biz/demo/demo，应该能看到一个基本UI界面，可以尝试进行基本的增删改查操作。
+启动Server成功运行后，打开浏览器建议FireFox，访问：  http://localhost:8080/prototype/   ，访问相关菜单项进行基本的增删改查操作。
 
 Tips：Web层开发过程如果遇到问题，可以尝试利用[![link](images/link.gif)struts2-config-browser-plugin](http://struts.apache.org/2.x/docs/config-browser-plugin.html)，
 访问：http://localhost:8080/prototype/config-browser/index ，查看相关Web层配置是否符合预期从而查找分析问题
