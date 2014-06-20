@@ -118,7 +118,7 @@ Joda Time的主要作为方便的日期时间工具类来用，如常用的日�
 
 **Eclipse IDE**：既然走的Spring路线，那自然首选[![link](images/link.gif)Spring Tool Suite](http://www.springsource.org/sts)
 
-**Source Version Control**: SVN/GIT等大可根据自身项目情况选择即可
+**Source Version Control**: 主流的源代码版本控制机制，SVN/GIT等大可根据自身项目情况选择即可
 
 **Apache Maven 3**: 整个项目采用Maven进行工程依赖管理，目前熟悉在用[![link](images/link.gif)Apache Maven3.0.X](http://maven.apache.org/docs/3.0.5/release-notes.html)系列
 
@@ -128,11 +128,17 @@ Joda Time的主要作为方便的日期时间工具类来用，如常用的日�
 **Continuous Integration**：对于大型团队开发项目，搭建自动化构建的持续集成环境那就更是非常有必要了。既能提早及时有效的发现开发过程中的Bug反馈，又能极大的规范和简化应用部署发布流程。
 [![link](images/link.gif)Jenkins(以前的Hudson)](http://jenkins-ci.org/)，搭配丰富的插件，功能强大，方便好用。
 
+**Sonar (Code Quality Review)**: 对于一个人员众多大型的应用系统开发，一套有效的自动化代码质量检测评审工具既可以提升和规范整个团队的代码质量，也可以大幅减轻人工评审的工作量。SonarQube™ software (previously known as “Sonar”) is an open platform to manage code quality. 。当然，除了工具层面的自动化评审，定期的人工评审机制对于项目质量的保证还是很有必要的。
+
+**Unix/Linux Shell Scripts**: 绝大部分情况J2EE应用都会部署在Unix/Linux操作系统环境，通过编写一些常用的Shell脚本可以有效的提高应用更新的效率和简化人工操作流程，尤其是在开发环境可以实现全自动更新部署。
+
 ## Runtime Environment
 
 以下首先列举本框架在自己开发过程中的相关环境以及实际在生产环境配置运行过的环境说明，鉴于Java多元化运行环境支持和Hibernate通用数据库支持，应该是能支持绝大部分主流J2EE运行环境的，具体可自行测试部署。
 
 * **JDK**：JDK1.6，理论应该JKD1.5+都可
+
+* **System**：主流支持Java运行的操作系统皆可部署运行，目前已在CentOS Server/Ubuntu Server等主流Linux操作系统生产环境运行 
 
 * **J2EE Server**：vfabric-tc-server-developer-2.7.2.RELEASE(基于Tomcat7)或Jetty，其他测试运行过的包括Tomcat 7，Weblogic 10g
 
