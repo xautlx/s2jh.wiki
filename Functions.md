@@ -82,3 +82,11 @@
 ~~~
 
 ![function-fav](images/function-fav.png)
+
+## 附件处理功能
+
+框架提供一个通用的附件上传/业务对象关联/下载/访问控制等基础支持，具体可参考公告管理功能编辑界面。
+
+![function-files1](images/function-files1.png)
+
+![function-files1](images/function-files2.png)
