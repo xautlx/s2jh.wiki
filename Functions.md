@@ -70,3 +70,15 @@
 在开发测试阶段，提供一些诸如“Struts配置”,“H2 Server管理服务”等辅助功能，一般在生产系统会屏蔽这些功能。
 
 ![function-util](images/function-dev.gif)
+
+## 通用表单数据收藏记忆功能
+
+对于一些诸如销售单创建界面，不同登录用户可能对于一些表单选项希望能设置自己常用的选项以便在下次登录或刷新页面时能“记住”自己的个性配置，可以有效的提升用户友好体验。
+
+为此，框架提供一个基础通用的表单数据收藏记忆功能，只需要在开发时为需要支持“记忆”功能的表单元素添加data-profile-param属性，设定一个唯一标识当前记忆收藏选项的字符串，然后登录用户在表单界面，鼠标滑过时会出现一个收藏的心形图标，用户点击即可把对应表单元素当前值收藏记录到后端数据库，刷新页面或下次登录访问，系统会自动基于之前设定值初始化表单选项值。
+
+~~~
+<s:select name="accountSubject.id" list="paymentAccountSubjects" data-profile-param="default_sale_delivery_account_subject_id" />
+~~~
+
+![function-fav](images/function-fav.png)

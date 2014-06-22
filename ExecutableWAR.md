@@ -27,6 +27,10 @@
 
 登录进入主界面后显示[框架应用主界面](UI)。
 
+## Eclipse工程开发运行模式
+
+如果你想更进一步基于git源码工程在eclipse开发环境运行体验框架原型应用，可参考[开发配置说明](DevCfg)。
+
 ## Reference
 
 prototype工程目录下的pom.xml中包含一个standalone的profile定义，可以Maven运行：mvn install -Pstandalone，可在target目录下生成完整prototype-standalone.war和增量prototype-simplified.war两个文件。
