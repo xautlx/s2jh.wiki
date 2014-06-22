@@ -28,6 +28,8 @@ http://www.keenthemes.com/preview/index.php?theme=metronic_admin。
 
 ![ui-edit2](images/ui-edit2.gif)
 
+![grid-master-detail](images/grid-master-detail.png)
+
 ![ui-roler2](images/ui-roler2.gif)
 
 ![ui-cascade](images/ui-subgrid.gif)
