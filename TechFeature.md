@@ -58,7 +58,7 @@
 而且现在也收编到SpringSource名门麾下，那就它了吧。验证码那自然是主流的[![link](images/link.gif)JCaptcha](http://jcaptcha.sourceforge.net/)，并进行一定程度的样式扩展定义。
 
 
-**Report Support**: 把Excel导出操作也看成是报表输出的一种常见形式，对此[![link](images/link.gif)Apache POI](http://poi.apache.org/)是少不了的，在此基础上还选择了[![link](images/link.gif)JXLS](http://jxls.sourceforge.net/)可以比较方便的以模板的形式进行Excel数据的导出导入操作，比起直接的POI API操作更简洁。
+**[Report Support](Report)**: 把Excel导出操作也看成是报表输出的一种常见形式，对此[![link](images/link.gif)Apache POI](http://poi.apache.org/)是少不了的，在此基础上还选择了[![link](images/link.gif)JXLS](http://jxls.sourceforge.net/)可以比较方便的以模板的形式进行Excel数据的导出导入操作，比起直接的POI API操作更简洁。
 对于更专业复杂的报表需求，那自然需要专业的报表引擎和工具来支持，框架选择自己熟悉的[![link](images/link.gif)JasperReport](http://community.jaspersoft.com/)及其最新可视化建模工具[![link](images/link.gif)Jaspersoft Studio](http://community.jaspersoft.com/project/jaspersoft-studio)，结合Struts集成、中文字体扩展、设计工具等整合，基本可以解决大部分企业报表需求。
 同时可以再整合[![link](images/link.gif)JasperReports Server](http://community.jaspersoft.com/project/jasperreports-server)实现一整套报表设计和部署运行服务。
 
