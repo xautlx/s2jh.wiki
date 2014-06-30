@@ -50,8 +50,12 @@ TODO 基于JQuery Flot的销售趋势图，折线图/饼状图/柱状图等
 
 ### （打印）销售发货单
 
-TODO
+![rpt-sd1](images/rpt-sd1.png)
+
+![rpt-sd2](images/rpt-sd2.png)
 
 ### （打印）物流快递单
 
-典型的套打业务。TODO
+典型的套打业务：
+
+![rpt-exp](images/rpt-exp.png)
