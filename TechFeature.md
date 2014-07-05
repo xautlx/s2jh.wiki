@@ -21,6 +21,8 @@
 
 **Chart/Plot**: 对于一些客户需要很炫的在线图表功能，虽然Flash不失为一个选择，但是更倾向于类似[![link](images/link.gif)JQuery Flot](http://www.flotcharts.org/)这样的Javascript插件。
 
+**Grid/Table**: 对于企业应用具有一个功能强大的表格Grid组件，无论对于开发和用户体验来说，都能起到事半功倍的效果。经过多个项目经验积累，框架选择了目前主流的[![link](images/link.gif)JQuery jqGrid插件](http://www.trirand.com/blog/)。该Grid组件功能非常丰富强大，除了一些分页、多字段排序等基础功能外，还包括诸如TreeGrid、SubGrid、AdvancedSearch、Group、ColumnChooser等众多高级特性，具体可参考其官方示例[![link](images/link.gif)jqGrid Demo](http://trirand.com/blog/jqgrid/jqgrid.html)。
+
 **CSS Framework**： 最热火的[![link](images/link.gif)Twitter Bootstrap](http://twitter.github.com/bootstrap/)，提供了简便的布局能力和基本的页面美化。
 并结合lesscss-maven-plugin实现构建过程自动基于less文件定义生成对应css文件支持。
 
