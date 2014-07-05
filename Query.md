@@ -68,8 +68,6 @@
  
  ~~~
  
- $(function() {
-    $(".grid-biz-stock-commodity-stock-sumByStorageLocation").data("gridOptions", {
         url : WEB_ROOT + '/biz/stock/commodity-stock!findByGroupStorageLocation',
         colModel : [ {
             label : '商品主键',
