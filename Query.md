@@ -44,8 +44,7 @@
  ![query-sum](images/query-sum.png)
  
  * Controller代码示例：
- ~~~
- 
+ ~~~java
      @MetaData(value = "按库存地汇总库存量")
     public HttpHeaders findByGroupStorageLocation() {
         setModel(findByGroupAggregate("commodity.id", "commodity.sku", "commodity.barcode", "commodity.title",
@@ -61,13 +60,13 @@
                 "sum(stockThresholdQuantity)", "sum(availableQuantity)"));
         return buildDefaultHttpHeaders();
     }
-    
 ~~~
+ 
  
  * JSP/JS(部分)代码示例：
  
- ~~~
  
+ ~~~javascript
         url : WEB_ROOT + '/biz/stock/commodity-stock!findByGroupStorageLocation',
         colModel : [ {
             label : '商品主键',
@@ -106,6 +105,5 @@
             width : 60,
             editable : true,
             formatter : 'number'
-         }
-            
+         }    
  ~~~
