@@ -39,7 +39,7 @@
 
 ## 分组/聚合/统计
 
- 除了基本的增删改查数据访问，对于企业应用系统还有一种很常见的分组聚合统计，例如需要把明细库存信息按照库存地/商品等不同维度进行分组汇总统计显示。为了简化此类需求的开发，框架做了一个基于JPA Criteria的进一步封装，前端层面只需简单传入需要分组和聚合规则的属性列表，即可返回与之对应便于用于JSON序列化的Map结构数据，最方便的是即便是聚合属性也能像常规的对象属性查询一样支持动态参数/分页/排序等特性。
+ 除了基本的增删改查数据访问，对于企业应用系统还有一种很常见的分组聚合统计，例如需要把明细库存信息按照库存地/商品等不同维度进行分组汇总统计显示。为了简化此类需求的开发，框架做了一个基于JPA Criteria的进一步封装，开发层面只需Web层简单传入需要分组和聚合规则（典型的加减乘除以及case when语法支持等）的属性列表，即可返回与之对应便于用于JSON序列化的Map结构数据，最方便的是即便是聚合属性也能像常规的对象属性查询一样支持动态参数/分页/排序等特性。
  
 ### 库存分组聚合统计
  
@@ -115,14 +115,14 @@
 
  * Controller代码示例：
  ~~~java
-    @MetaData(value = "销售商品毛利统计")
-    @SecurityControllIgnore
+    @MetaData(value = "销售商品毛利统计", comments = "由于可能出现完全赠品类型的0销售额订单，需要引入case when判断处理否则会出现除零错误")
+    public HttpHeaders findByGroupCommodity() {
     public HttpHeaders findByGroupCommodity() {
         setModel(findByGroupAggregate("commodity.id", "commodity.sku", "commodity.title",
-                "max(case(equal(amount,0),-1,quot(diff(amount,costAmount),amount)))",
-                "min(case(equal(amount,0),-1,quot(diff(amount,costAmount),amount)))", "sum(diff(amount,costAmount))",
-                "sum(amount)", "sum(quantity)",
-                "case(equal(sum(amount),0),-1,quot(sum(diff(amount,costAmount)),sum(amount)))"));
+                "max(case(equal(amount,0),-1,quot(diff(amount,costAmount),amount))) as maxProfitRate",
+                "min(case(equal(amount,0),-1,quot(diff(amount,costAmount),amount))) as minProfitRate",
+                "sum(diff(amount,costAmount)) as sumProfitAmount", "sum(amount)", "sum(quantity)",
+                "case(equal(sum(amount),0),-1,quot(sum(diff(amount,costAmount)),sum(amount))) as avgProfitRate"));
         return buildDefaultHttpHeaders();
     }
 ~~~
