@@ -41,13 +41,9 @@
 
  除了基本的增删改查数据访问，对于企业应用系统还有一种很常见的分组聚合统计，例如需要把明细库存信息按照库存地/商品等不同维度进行分组汇总统计显示。为了简化此类需求的开发，框架做了一个基于JPA Criteria的进一步封装，前端层面只需简单传入需要分组和聚合规则的属性列表，即可返回与之对应便于用于JSON序列化的Map结构数据，最方便的是即便是聚合属性也能像常规的对象属性查询一样支持动态参数/分页/排序等特性。
  
- * 库存分组聚合统计
+### 库存分组聚合统计
  
  ![query-sum](images/query-sum.png)
- 
- * 销售分组聚合统计
- 
-  ![query-sum](images/query-sum2.png)
  
  * Controller代码示例：
  ~~~java
@@ -66,22 +62,10 @@
                 "sum(stockThresholdQuantity)", "sum(availableQuantity)"));
         return buildDefaultHttpHeaders();
     }
-    
-    @MetaData(value = "销售商品毛利统计")
-    @SecurityControllIgnore
-    public HttpHeaders findByGroupCommodity() {
-        setModel(findByGroupAggregate("commodity.id", "commodity.sku", "commodity.title",
-                "max(case(equal(amount,0),-1,quot(diff(amount,costAmount),amount)))",
-                "min(case(equal(amount,0),-1,quot(diff(amount,costAmount),amount)))", "sum(diff(amount,costAmount))",
-                "sum(amount)", "sum(quantity)",
-                "case(equal(sum(amount),0),-1,quot(sum(diff(amount,costAmount)),sum(amount)))"));
-        return buildDefaultHttpHeaders();
-    }
 ~~~
  
  
  * JSP/JS(部分)代码示例：
- 
  
  ~~~javascript
         url : WEB_ROOT + '/biz/stock/commodity-stock!findByGroupStorageLocation',
@@ -124,8 +108,79 @@
             formatter : 'number'
          }    
  ~~~
+
+### 销售分组聚合统计
  
- * 主要实现接口：
+  ![query-sum](images/query-sum2.png)
+
+ * Controller代码示例：
+ ~~~java
+    @MetaData(value = "销售商品毛利统计")
+    @SecurityControllIgnore
+    public HttpHeaders findByGroupCommodity() {
+        setModel(findByGroupAggregate("commodity.id", "commodity.sku", "commodity.title",
+                "max(case(equal(amount,0),-1,quot(diff(amount,costAmount),amount)))",
+                "min(case(equal(amount,0),-1,quot(diff(amount,costAmount),amount)))", "sum(diff(amount,costAmount))",
+                "sum(amount)", "sum(quantity)",
+                "case(equal(sum(amount),0),-1,quot(sum(diff(amount,costAmount)),sum(amount)))"));
+        return buildDefaultHttpHeaders();
+    }
+~~~
+ 
+ 
+ * JSP/JS(部分)代码示例：
+ 
+ 
+ ~~~javascript
+url : WEB_ROOT + "/biz/sale/sale-delivery-detail!findByGroupCommodity",
+        colModel : [ {
+            name : 'commodity.id',
+            hidden : true,
+            hidedlg : true
+        }, {
+            label : '商品编码',
+            name : 'commodity.sku',
+            width : 50,
+            align : 'center'
+        }, {
+            label : '商品名称',
+            name : 'commodity.title',
+            width : 200,
+            align : 'left'
+        }, {
+            label : '最低毛利率',
+            name : 'minProfitRate',
+            width : 40,
+            formatter : 'percentage'
+        }, {
+            label : '最高毛利率',
+            name : 'maxProfitRate',
+            width : 40,
+            formatter : 'percentage'
+        }, {
+            label : '平均毛利率',
+            name : 'avgProfitRate',
+            width : 50,
+            formatter : 'percentage'
+        }, {
+            label : '总计销售数量',
+            name : 'sum(quantity)',
+            width : 50,
+            formatter : 'number'
+        }, {
+            label : '总计销售金额',
+            name : 'sum(amount)',
+            width : 50,
+            formatter : 'currency'
+        }, {
+            label : '总计毛利金额',
+            name : 'sumProfitAmount',
+            width : 50,
+            formatter : 'currency'
+        } ] 
+ ~~~
+
+### 主要接口实现定义
  
  ~~~java
      /**
