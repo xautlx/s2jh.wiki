@@ -31,7 +31,13 @@
 
 如果你想更进一步基于git源码工程在eclipse开发环境运行体验框架原型应用，可参考[开发配置说明](DevCfg)。
 
+## war文件部署模式
+
+如果你想输出单独的war格式文件部署到单独的tomcat中，可以直接基于prototype工程目录下的pom.xml运行maven install生成target目录下的prototype.war即可。
+
 ## Reference
+
+**特别提示**：如下描述主要是介绍一下框架独立运行和增量运行部署包的maven 配置定义，主要用于独立运行演示之用，实际部署不需要涉及这些，按照常规的Eclipse打包或maven install生成war文件即可。
 
 prototype工程目录下的pom.xml中包含一个standalone的profile定义，可以Maven运行：mvn install -Pstandalone，可在target目录下生成完整prototype-standalone.war和增量prototype-simplified.war两个文件。
 
