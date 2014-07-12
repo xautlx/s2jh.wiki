@@ -70,7 +70,7 @@ STS自带一个基于Tomcat的vfabric-tc-server，可以直接用于开发调试
 
 ## 初始化Server运行
 
-框架默认配置以H2嵌入数据库运行模式，首次运行需要初始化数据库。如下图，修改对应文件和参数为true：
+框架默认配置以H2嵌入数据库运行模式，**特别注意：首次运行需要设置参数初始化数据库**。如下图，修改对应文件和参数为 **jdbc.initialize.database.enable=true**：
 
 ![dev_cfg_init](images/dev_cfg_init.png)
 
