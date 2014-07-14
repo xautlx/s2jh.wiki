@@ -17,6 +17,6 @@
 
 * 在各project工程对应的generator\\entity_list.properties添加Entity类的定义
 * 以Maven命令和Eclipse Maven插件方式运行对应工程的pom.xml：mvn compile -Pgenerator
-* maven执行完成后可刷新工程展开工程对应的generator\codes目录，找到所需框架代码拷贝到对应业务工程代码目录下
+* maven执行完成后可刷新工程展开工程对应的target\generated-codes目录，找到所需框架代码拷贝到对应业务工程代码目录下
 * 刷新业务工程如果新代码没有编译错误，则说明生成代码基本可用，可以尝试通过UI界面进行基本的CRUD功能验证
 * 然后在框架代码基础之上追加特定的业务代码实现即可
