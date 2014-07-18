@@ -66,7 +66,7 @@
 对于更专业复杂的报表需求，那自然需要专业的报表引擎和工具来支持，框架选择自己熟悉的[![link](images/link.gif)JasperReport](http://community.jaspersoft.com/)及其最新可视化建模工具[![link](images/link.gif)Jaspersoft Studio](http://community.jaspersoft.com/project/jaspersoft-studio)，结合Struts集成、中文字体扩展、设计工具等整合，基本可以解决大部分企业报表需求。
 同时可以再整合[![link](images/link.gif)JasperReports Server](http://community.jaspersoft.com/project/jasperreports-server)实现一整套报表设计和部署运行服务。
 
-** [Workflow Support](BPM)**: 整合集成最新的[![link](images/link.gif)Activiti](http://activiti.org/)工作流引擎，开发阶段采用Eclipse插件进行流程设计，
+**[Workflow Support](BPM)**: 整合集成最新的[![link](images/link.gif)Activiti](http://activiti.org/)工作流引擎，开发阶段采用Eclipse插件进行流程设计，
 框架提供一些基础管理功能，更强大完整的管理功能可借助部署activiti-explore实现在线的流程设计和管理；为了降低工作流与业务系统的耦合度，可以再借助activiti-rest以REST方式实现工作流引擎与业务流程的交互。
 
 ## DAO Layer
