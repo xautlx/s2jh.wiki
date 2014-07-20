@@ -15,11 +15,13 @@
 
 * 版本列表视图：
 
-![audit-list](images/audit-list.gif)
+![audit-list](images/audit-list.png)
 
 * 版本对比视图：
 
-![audit-compare](images/audit-compare.gif)
+![audit-compare](images/audit-compare.png)
+
+![audit-compare](images/audit-compare-more.png)
 
 ### 关于列表界面“操作类型”，“原状态”，“新状态”，“操作说明”几个属性的处理
 
@@ -30,87 +32,3 @@
 **原状态，新状态**： 一般业务操作都涉及到数据对象的状态变更，如“提交”操作涉及从“草稿”迁移到“待审”状态，“审核”操作涉及到从“待审”迁移到“审核通过”或“审核未过”状态变化等；
 
 **操作说明**： 用于补充记录操作的原因、过程、结果等说明，如审核不过的原因等；
-
-## 主要用法说明
-
-* 在Entity定义中添加审计相关Annotation
-
-只需在需要审计的Entity定义上面添加Hibernate Envers Annotation注解即可，如实体对象添加@Audited注解，相关无需关联审计的属性添加@NotAudited注解。
-
-参考XsTransferReq样例对象定义：
-
-```
-
-@Audited
-public class XsTransferReq extends AbstractAuditEntity<String>
-
-
-```
-
-```
-
-    @Audited(targetAuditMode = RelationTargetAuditMode.NOT_AUDITED)
-    public XsJbxx getNewXsJbxx() {
-        return newXsJbxx;
-    }
-    
-```
-
-* 在Controller方法中动态设置相关审计属性
-
-参考XsTransferAuditController用法示意：
-
-```
-
-    @MetaData(title = "主管审批")
-    public HttpHeaders doAudit() {
-        if (isDisallowAudit()) {
-            throw new DataOperationDeniedException();
-        }
-        //审计记录原状态
-        ExtRevisionListener.setOldState(bindingEntity.getState().name());
-        //审计记录业务操作说明
-        ExtRevisionListener.setOperationExplain(bindingEntity.getAuditExplain());
-        boolean auditResult = BooleanUtils.toBoolean(this.getRequiredParameter("auditResult"));
-        String userAclCode = AuthContextHolder.getAclCode();
-        if (bindingEntity.getState().equals(XsTransferReqStateEnum.S20SBMTD)
-                && bindingEntity.getSourceXx().getSszgdwm().equals(userAclCode)) {
-            bindingEntity.setState(auditResult ? XsTransferReqStateEnum.S30SRCPASSD
-                    : XsTransferReqStateEnum.S40SRCNPASS);
-            //审计记录操作动作
-            ExtRevisionListener.setOperationEvent(XsTransferReq.XsTransferReqEventEnum.SRC_AUDIT.name());
-        } else if (bindingEntity.getState().equals(XsTransferReqStateEnum.S30SRCPASSD)
-                && bindingEntity.getTargetXx().getSszgdwm().equals(userAclCode)) {
-            bindingEntity.setState(auditResult ? XsTransferReqStateEnum.S50TGTPASSD
-                    : XsTransferReqStateEnum.S60TGTNPASS);
-            //审计记录操作动作
-            ExtRevisionListener.setOperationEvent(XsTransferReq.XsTransferReqEventEnum.TGT_AUDIT.name());
-        }
-        //审计记录新状态
-        ExtRevisionListener.setNewState(bindingEntity.getState().name());
-        bindingEntity.setLastAuditTime(new Date());
-        xsTransferReqService.save(bindingEntity);
-        setModel(OperationResult.buildSuccessResult("审批操作完成"));
-        return buildDefaultHttpHeaders();
-    }
-
-```
-
-* 通用版本数据查看UI视图定义
-
-为对象的编辑或查看界面Tab中添加通用的revisionIndex版本数据展示入口：
-
-```
-
-<s2:tabbedpanel disableItemsExcludeFirst="%{isBlank(#parameters.id)}">
-    <ul>
-        <li><a href="${base}/biz/xs/xs-transfer-audit...">
-        <span>基本信息</span>
-        </a></li>
-        <li><a href="${base}/biz/xs/xs-transfer-req!revisionIndex?id=<s:property value='#parameters.id'/>">
-        <span>操作记录</span>
-        </a></li>
-    </ul>
-</s2:tabbedpanel>
-
-```
