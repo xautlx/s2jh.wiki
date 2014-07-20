@@ -35,13 +35,13 @@ Spring 3已经提供比较便捷的定时任务功能支持，如定时间隔及
 
 ## 用法介绍
 
-在showcase工程中,演示了如下几种定时任务用法,基本涵盖了企业应用比较典型的定时业务场景.
+在prototype工程中,演示了如下几种定时任务用法,基本涵盖了企业应用比较典型的定时业务场景.
 
-参考配置文件 showcase\src\main\resources\service\spring-schedule.xml
+参考配置文件 prototype\src\main\resources\service\spring-schedule.xml
 
 * 基于Spring Schedule XML配置的定时任务列表，适合定义在每台服务器节点执行并且无需日志记录、无需管理界面干预等功能支持的任务 
 
-```
+```xml
     <task:scheduled-tasks scheduler="springScheduler">
         <!-- 固定间隔触发任务，单位毫秒 -->
         <task:scheduled ref="systemSechduleService" method="pubPostCacheRefreshTimely"
@@ -51,7 +51,7 @@ Spring 3已经提供比较便捷的定时任务功能支持，如定时间隔及
 
 * 基于Spring与Quartz整合以RAM内存存储非cluster集群的任务列表，适合定义在每台服务器节点都执行的任务
 
-```
+```xml
     <bean id="quartzRAMScheduler" class="lab.s2jh.schedule.ExtSchedulerFactoryBean">
         <property name="schedulerName" value="quartzRAMScheduler" />
         <!-- quartz配置 -->
@@ -86,7 +86,7 @@ Spring 3已经提供比较便捷的定时任务功能支持，如定时间隔及
 
 * 基于Spring与Quartz整合并且支持cluster集群的任务列表，适合定义需要在多个服务器节点中确保同一时间只有一个任务实例执行的任务
 
-```
+```xml
     <bean id="quartzClusterScheduler" class="lab.s2jh.schedule.ExtSchedulerFactoryBean">
         <property name="schedulerName" value="quartzClusterScheduler" />
         <!-- quartz配置 -->
