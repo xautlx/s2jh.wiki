@@ -19,19 +19,15 @@ Spring 3已经提供比较便捷的定时任务功能支持，如定时间隔及
 
 * **可配置定时任务管理**： 基于数据库记录方式动态配置和实时调整运行参数
 
-![schedule-cfg](images/schedule-cfg.gif)
-
-![schedule-edit](images/schedule-edit.gif)
+![schedule-cfg](images/schedule-cfg.png)
 
 * **定时任务动态管理**： 对所有定时任务进行启动暂停和立即运行等实时管理操作
 
-![schedule-mgmt](images/schedule-mgmt.gif)
+![schedule-mgmt](images/schedule-mgmt.png)
 
 * **定时任务历史记录**： 记录查看定时任务运行记录列表和明细以及异常堆栈日志等
 
-![schedule-hist-list.gif](images/schedule-hist-list.gif)
-
-![schedule-hist-view.gif](images/schedule-hist-view.gif)
+![schedule-hist-list.gif](images/schedule-hist-list.png)
 
 ## 用法介绍
 
