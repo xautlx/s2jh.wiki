@@ -16,9 +16,9 @@ http://www.keenthemes.com/preview/index.php?theme=metronic_admin。
 
 ## 主要界面截图
 
-![ui-signin](images/ui-signin.gif)
+![ui-signin](images/ui-signin.png)
 
-![ui-layout](images/ui-layout.gif)
+![ui-layout](images/ui-layout.png)
 
 ![ui-layout2](images/ui-layout2.gif)
 
