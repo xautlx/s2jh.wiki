@@ -121,7 +121,7 @@ UI组件部分的设计主要基于JQuery/Bootstrap及相关插件，在尽量�
 
 ### 日历选取组件
 
-* Java属性定义：
+* Java参数定义：
 
 ```Java
     /** 
@@ -141,7 +141,7 @@ UI组件部分的设计主要基于JQuery/Bootstrap及相关插件，在尽量�
     protected String offset;
 ```
 
-* Javascript属性定义：
+* Javascript参数定义：
 
 ```Javascript
             /**
@@ -169,7 +169,7 @@ UI组件部分的设计主要基于JQuery/Bootstrap及相关插件，在尽量�
 
 ### 树形结构数据下拉选取组件
 
-* 参数定义：
+* Javascript参数定义：
 
 ```Javascript
             /**
@@ -193,7 +193,7 @@ UI组件部分的设计主要基于JQuery/Bootstrap及相关插件，在尽量�
 
 * Form表单编辑模式用法：
 
-```JSP
+```HTML
                 <div class="form-group">
                     <label class="control-label">商品类别</label>
                     <div class="controls">
