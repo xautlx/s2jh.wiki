@@ -161,3 +161,40 @@ JS扩展属性列表：
     <td>默认组件按照年月日格式，添加此属性则支持时分秒选取</td>
   </tr>
 </table>  
+
+### 树形结构数据下拉选取组件
+
+* 参数定义：
+
+```Javascript
+            /**
+             * 基于zTree封装下拉树形结构数据选取组件
+             * @param data-url AJAX请求URL地址，返回zTree结构的JSON数据
+             * @param data-position 基于jQuery UI position的位置参数
+             */
+```
+
+*  Grid Inline编辑模式用法：
+
+```Javascript
+            editoptions : {
+                dataInit : function(elem, opt) {
+                    $(elem).treeselect({
+                        url : WEB_ROOT + "/myt/md/category!categoryList"
+                    });
+                }
+            },
+```
+
+* Form表单编辑模式用法：
+
+```JSP
+                <div class="form-group">
+                    <label class="control-label">商品类别</label>
+                    <div class="controls">
+                        <s:textfield name="category.display" data-toggle="treeselect"
+                            data-url="%{#attr.base+'/myt/md/category!categoryList'}" />
+                        <s:hidden name="category.id" />
+                    </div>
+                </div>
+```
