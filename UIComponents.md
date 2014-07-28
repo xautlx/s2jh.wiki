@@ -121,46 +121,51 @@ UI组件部分的设计主要基于JQuery/Bootstrap及相关插件，在尽量�
 
 ### 日历选取组件
 
+* Java属性定义：
+
+```Java
+    /** 
+     * 日期格式，支持几个预定义格式属性值：date=yyyy-MM-dd, timestamp=yyyy-MM-dd HH:mm:ss 
+     * 其余则按照 @see DateFormat 提供格式字符串即可
+     */
+    protected String format = "yyyy-MM-dd";
+
+    /**
+     * 在通过OGNL未获取到对应的日期值的情况下，是否默认初始化为当前系统时间
+     */
+    protected Boolean current = Boolean.FALSE;
+
+    /**
+     * 基于当前日期的一个偏差值，格式示例：+30d:当前30天之后，-1m：当前一个月之前，+1y: 当前1年之后
+     */
+    protected String offset;
 ```
 
-<s3:datetextfield name="accountExpireTime" />           
+* Javascript属性定义：
 
+```Javascript
+            /**
+             * 日期选取组件
+             * @param data-timepicker 布尔值标识是否支持时分选取
+             */
 ```
 
-Struts标签扩展属性列表：    
+* 用法示例：
 
-<table>
-  <tr>
-    <td>format</td>
-    <td>显示和选取格式</td>
-    <td>format="yyyy-MM"</td>
-    <td>日期格式，支持几个预定义格式属性值：date=yyyy-MM-dd, timestamp=yyyy-MM-dd HH:mm:ss 其余则按照 DateFormat 提供格式字符串即可</td>
-  </tr>
-  <tr>
-    <td>current</td>
-    <td>默认初始化为当前时间</td>
-    <td>current="true"</td>
-    <td>在通过OGNL未获取到对应的日期值的情况下，是否默认初始化为当前系统时间</td>
-  </tr>
-  <tr>
-    <td>offset</td>
-    <td>时间偏移</td>
-    <td>offset=“+30d”</td>
-    <td>基于当前日期的一个偏差值，格式示例：+30d:当前30天之后，-1m：当前一个月之前，+1y: 当前1年之后。
-    一般用在查询表单时间段查询初始化一个合理的默认区间段</td>
-  </tr>
-</table>  
-
-JS扩展属性列表：
-
-<table>
-  <tr>
-    <td>data-timepicker</td>
-    <td>时间选取格式</td>
-    <td>data-timepicker=“true”</td>
-    <td>默认组件按照年月日格式，添加此属性则支持时分秒选取</td>
-  </tr>
-</table>  
+```JSP
+            <div class="form-group ">
+                <div class="input-group input-medium">
+                    <span class="input-group-addon">开始日期</span>
+                    <s3:datetextfield name="dateFrom" offset="-30d" />
+                </div>
+            </div>
+            <div class="form-group">
+                <div class="input-group input-medium">
+                    <span class="input-group-addon">截止日期</span>
+                    <s3:datetextfield name="dateTo" current="true" />
+                </div>
+            </div>
+```
 
 ### 树形结构数据下拉选取组件
 
@@ -174,7 +179,7 @@ JS扩展属性列表：
              */
 ```
 
-*  Grid Inline编辑模式用法：
+*  Grid Inline编辑模式用法示例：
 
 ```Javascript
             editoptions : {
