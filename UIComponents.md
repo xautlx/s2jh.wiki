@@ -27,8 +27,7 @@ UI组件部分的设计主要基于JQuery/Bootstrap及相关插件，在尽量�
  
  示例：   
     
-```    
-
+```Java
     @MetaData(value = "电子邮件", tooltips = "可用于用户自助找回密码，接收系统通知等")
     private String email;
     
@@ -43,7 +42,6 @@ UI组件部分的设计主要基于JQuery/Bootstrap及相关插件，在尽量�
     public String getSigninid() {
         return signinid;
     }
-
 ```
     
 ![ui-validation](images/ui-validation.png)
@@ -92,6 +90,18 @@ UI组件部分的设计主要基于JQuery/Bootstrap及相关插件，在尽量�
 
 ### Tab标签组件
 
+* Javascript参数定义：
+
+```Javascript
+            /**
+             * 扩展bootstrap的tab组件支持ajax类型处理
+             * @param href 三种参数模式：#abc 基本的bootstrap tab定位模式; #auto 自动基于内容区域div顺序匹配定位; url链接形式则表示点击AJAX异步加载
+             * @param data-tab-disabled  主要用在添加数据时控制只有第一个标签项可用其余禁用，在第一个标签项保存后自动刷新整个Tab其余标签项可用。
+             */
+```
+
+* 用法示例：
+
 ```HTML
 <div class="tabbable tabbable-custom tabbable-secondary">
     <ul class="nav nav-tabs">
@@ -105,17 +115,6 @@ UI组件部分的设计主要基于JQuery/Bootstrap及相关插件，在尽量�
     </ul>
 </div>
 ```
-
-扩展属性列表：
-
-<table>
-  <tr>
-    <td>data-tab-disabled</td>
-    <td>Disable当前标签项</td>
-    <td></td>
-    <td>主要用在添加数据时控制只有第一个标签项可用其余禁用，在第一个标签项保存后自动刷新整个Tab其余标签项可用。</td>
-  </tr>
-</table>  
 
 ### 日历选取组件
 
