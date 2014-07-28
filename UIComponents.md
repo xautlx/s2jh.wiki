@@ -92,8 +92,7 @@ UI组件部分的设计主要基于JQuery/Bootstrap及相关插件，在尽量�
 
 ### Tab标签组件
 
-```
-
+```HTML
 <div class="tabbable tabbable-custom tabbable-secondary">
     <ul class="nav nav-tabs">
         <li class="tools pull-right"><a href="javascript:;" class="btn default reload"><i class="fa fa-refresh"></i></a></li>
@@ -105,7 +104,6 @@ UI组件部分的设计主要基于JQuery/Bootstrap及相关插件，在尽量�
             href="${base}/auth/user!privileges?id=<s:property value='#parameters.id'/>">权限汇总</a></li>
     </ul>
 </div>
-
 ```
 
 扩展属性列表：
@@ -152,7 +150,7 @@ UI组件部分的设计主要基于JQuery/Bootstrap及相关插件，在尽量�
 
 * 用法示例：
 
-```JSP
+```HTML
             <div class="form-group ">
                 <div class="input-group input-medium">
                     <span class="input-group-addon">开始日期</span>
