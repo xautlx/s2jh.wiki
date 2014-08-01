@@ -56,6 +56,18 @@
 * [Project Site](https://github.com/xautlx/s2jh) - 工程托管GitHub的主入口地址
 * [FAQ](FAQ) - 常见问题或设计思路说明
 
+## Snapshot
+
+![ui-signin](https://raw.github.com/wiki/xautlx/s2jh/images/ui-signin.png)
+
+![ui-layout](https://raw.github.com/wiki/xautlx/s2jh/images/ui-layout.png)
+
+![Snapshot View](https://raw.github.com/wiki/xautlx/s2jh/images/index2.gif)
+
+![Snapshot View](https://raw.github.com/wiki/xautlx/s2jh/images/grid-master-detail.png)
+
+> 项目最新自动化持续集成构建状态 Travis-CI Status: [![Build Status](https://travis-ci.org/xautlx/s2jh.png?branch=master)](https://travis-ci.org/xautlx/s2jh)
+
 ## Reference
 
 * [关于作者](AboutAuthor)： 作者联系方式及个人资料简介
