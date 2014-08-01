@@ -4,17 +4,17 @@
 
 **提示说明**： 以下说明和截图以自己平时使用的Ubuntu 14  X64位操作系统环境，Windows和32位系统环境请注意对应调整安装软件版本和相关路径参数等。
 
-## JDK：JDK6
+## JDK：JDK7
 
-理论上JDK5+应该都可以，我目前本地是Oracle JDK6，这个安装我想就没必要不多说了。建议安装Oracle  JDK，网上说OpenJDK存在一些问题，不过具体没有实际验证过。
+目前已知在JDK5/6/7环境顺利运行（**注意**：在JDK8运行报错），我目前本地是Oracle JDK7，这个安装我想就没必要不多说了。建议安装Oracle  JDK，网上说OpenJDK存在一些问题，不过具体没有实际验证过。
 
 ![dev_cfg_jdk](images/dev_cfg_jdk.png)
 
-## IDE： Spring Tool Suite 3.5 based on Eclipse 4.3.X
+## IDE： Spring Tool Suite 3.6 based on Eclipse 4.X
 
-（Spring Tool Suite）STS3.5参考下载地址： http://spring.io/tools/sts/all  ，理论上Eclipse系列IDE应该都能正常导入使用。 
+（Spring Tool Suite）STS3.6参考下载地址： http://spring.io/tools/sts/all  ，理论上Eclipse系列IDE应该都能正常导入使用。 
 
-STS3.5中基本上预装集成了大部分常用插件，如Spring系列，GIT等，同时还包含一个vfabric-tc-server，直接作为WEB应用开发部署Server，不用再单独下载配置Tomcat了。
+STS3.6中基本上预装集成了大部分常用插件，如Spring系列，GIT等，同时还包含一个vfabric-tc-server，直接作为WEB应用开发部署Server，不用再单独下载配置Tomcat了。
 
 初始化一个Workspace，可以根据一些常见优化建议，设置Workspace UTF-8编码，关闭不必要的的Startup，Validation选项等，优化STS启动和工程编译构建时间。
 
@@ -23,7 +23,7 @@ STS3.5中基本上预装集成了大部分常用插件，如Spring系列，GIT�
 ## Apache Maven 3.0.X
 
 Apache Maven目前官方同步发布3.2, 3.1, 3.0系列，估计是互补兼容的要不也不会几个版本同时维护更新。
-目前自己本地为maven 3.0.4版本，其他版本未测试过，因此建议安装3.0.X系列Maven。
+目前自己本地为maven 3.0.5版本，其他版本未测试过，因此建议安装3.0.X系列Maven。
 
 参考下载地址：http://maven.apache.org/download.cgi  注意滚动到Maven 3.0.5区域。
 
