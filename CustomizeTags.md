@@ -33,6 +33,35 @@
     protected String validator;
 ```
 
+### Form表单数据的提交Confirm确认处理
+
+对于一些简单的单一字段值校验，如唯一性/可用性等，可以采用JQuery Validation标准的remote方法实现。但是对于一些复杂业务逻辑表单，有些数据需要进行复杂的组合校验，并且有些校验属于预警类需要用户一个反馈是否确认提交表单，比如典型的销售单提交时一般需要检查一下当前的可售库存，如果发现可售库存紧张或没有了，这时一般需要反馈用户这些预警信息，由用户来confirm确认是否允许库存不足情况下超卖下单，如果用户取消则不会创建任何数据库数据而是停留在表单界面以便用户修改数据再次提交;如果用户确认继续，则自动继续提交表单创建数据。
+
+用法示例：
+
+```Java
+    @MetaData("采购订单保存")
+    public HttpHeaders doSave() {
+        //先进行常规的must数据校验
+    
+        //检测本次提交表单没有用户已confirm确认标识，则进行相关预警校验检查
+        if (postNotConfirmedByUser()) {
+            List<String> messages = Lists.newArrayList();
+            if (true) {//改成实际的可售库存校验逻辑，反馈到前端提示用户确认是否超卖
+                messages.add("商品[123]库存紧张，可用库存量[2]");
+                messages.add("商品[234]库存紧张，可用库存量[3]");
+            }
+            if (messages.size() > 0) {
+                setModel(OperationResult.buildConfirmResult("销售单数据处理警告", messages));
+                //直接返回使用户进行Confirm确认
+                return buildDefaultHttpHeaders();
+            }
+
+            //所有must和confirm校验都通过，则进行业务数据提交
+            super.doSave();
+        }
+```
+
 ### 与Bootstrap CSS Framework的集成
 
 根据bootstrap 2.2.2官方文档和样例，编辑界面form表单采用form-horizontal样式，为了简化大量重复的control-group/control-label/controls层次化html元素编码，把这些重复率高的代码块抽取到标签库中；尽可能根据各组件特性定义相关默认属性值，如输入元素的cssClass,emptyOption属性等。
