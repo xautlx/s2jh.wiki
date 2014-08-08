@@ -70,7 +70,7 @@ STS自带一个基于Tomcat的vfabric-tc-server，可以直接用于开发调试
 
 ## 初始化Server运行
 
-框架默认配置以H2嵌入数据库运行模式，  **特别注意：首次运行需要设置参数初始化数据库**  。如下图，修改对应文件和参数为 **jdbc.initialize.database.enable=true** ：
+框架默认配置以H2嵌入数据库运行模式（如果你希望以MySQL数据库运行，参考 [MySQL数据库配置说明](DevCfg#MySQL)），  **特别注意：首次运行需要设置参数初始化数据库**  。如下图，修改对应文件和参数为 **jdbc.initialize.database.enable=true** ：
 
 ![dev_cfg_init](images/dev_cfg_init.png)
 
@@ -92,3 +92,34 @@ STS自带一个基于Tomcat的vfabric-tc-server，可以直接用于开发调试
 ## 开发指南
 
 之后即可参考开发指南部分进行Demo样列功能开发了！
+
+<a name="MySQL"/>
+### MySQL数据库配置说明
+
+框架默认以H2运行模式，考虑到实际情况框架另外再提供了基于MySQL的Profile配置以演示主流数据库配置，其余的数据库支持大同小异，添加相应的JDBC Driver的Maven配置和连接参数修改即可。
+
+* MySQL中创建s2jh框架对应数据库，注意必须为UTF-8编码。参考DDL脚本：CREATE DATABASE s2jh DEFAULT CHARACTER SET utf8 COLLATE utf8_general_ci; 
+
+* 找到prototype/src/main/resources/context/context-profiles.xml文件中mysql对应的spring profile定义部分，根据实际需要修改：
+
+```XML
+            <property name="poolProperties">
+                <bean class="org.apache.tomcat.jdbc.pool.PoolProperties">
+                    <property name="driverClassName" value="com.mysql.jdbc.Driver" />
+                    <!-- 创建MySQL UTF-8编码数据库脚本：CREATE DATABASE s2jh DEFAULT CHARACTER SET utf8 COLLATE utf8_general_ci; -->
+                    <property name="url" value="jdbc:mysql://localhost:3306/s2jh?characterEncoding=utf8" />
+                    <!-- 根据实际需要修改相应的用户和密码参数 -->
+                    <property name="username" value="root" />
+                    <property name="password" value="" />
+                </bean>
+            </property>
+```
+
+* 修改prototype/src/main/webapp/WEB-INF/web.xml中spring.profiles.default参数设定为mysql：
+
+```XML
+    <context-param>
+        <param-name>spring.profiles.default</param-name>
+        <param-value>mysql</param-value>
+    </context-param>
+```
