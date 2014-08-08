@@ -94,7 +94,7 @@ STS自带一个基于Tomcat的vfabric-tc-server，可以直接用于开发调试
 之后即可参考开发指南部分进行Demo样列功能开发了！
 
 <a name="MySQL"/>
-### MySQL数据库配置说明
+### 参考：MySQL数据库配置说明
 
 框架默认以H2运行模式，考虑到实际情况框架另外再提供了基于MySQL的Profile配置以演示主流数据库配置，其余的数据库支持大同小异，添加相应的JDBC Driver的Maven配置和连接参数修改即可。提示：以下配置和运行在MySQL 5.5.37版本测试通过。
 
