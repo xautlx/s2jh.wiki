@@ -64,7 +64,7 @@ import org.apache.struts2.convention.annotation.Namespace;
 
 **提示**： 如果业务模块以单独的project方式定义，即maven新的依赖业务jar，则注意修改webapp工程资源目录的struts.xml中struts.convention.action.includeJars添加新的jar名称定义，如：
 ```
-<constant name="struts.convention.action.includeJars" value=".*common-service.*,.*bpm-service.*,.*_wl_cls_gen.*" />
+<constant name="struts.convention.action.includeJars" value=".*common-service.*,.*_wl_cls_gen.*" />
 ```
 * 关于基础数据配置说明
 
