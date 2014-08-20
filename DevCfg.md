@@ -123,3 +123,47 @@ STS自带一个基于Tomcat的vfabric-tc-server，可以直接用于开发调试
         <param-value>mysql</param-value>
     </context-param>
 ```
+
+<a name="JRebel"/>
+### 参考：关于热部署开发的建议
+
+为了最大化提高开发效率，避免不必要的随时重启开发应用服务器导致的时间浪费，框架尝试了一下maven-tomcat-plugin、 cargo-maven2-plugin、以及jetty-maven-plugin等几种热部署方式，由于框架布局分解成多个项目依赖形式，同时采用了Servlet3.0规范的Embedded Resource模式把一些JS/CSS/Img等静态资源分散在多个project中，也可能是还没有完全掌握更细节的配置选项，目前发现几个插件都无法很好的实现在IDE修改任何代码后能友好的实现热部署更新。
+
+目前已验证最有效的机制是基于JRebel方式实现高效的开发热部署支持，有关JRebel插件的具体安装配置用法请自行网上途径了解。框架提供一个基本的rebel.xml配置文件参考，其中s2jh.root环境变量可通过系统环境变量/Java启动-D参数等形式设定指向框架git根目录：
+
+```XML
+<?xml version="1.0" encoding="UTF-8"?>
+<application xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.zeroturnaround.com" xsi:schemaLocation="http://www.zeroturnaround.com http://www.zeroturnaround.com/alderaan/rebel-2_0.xsd">
+
+    <classpath>
+        <dir name="${s2jh.root}/prototype/target/classes">
+        </dir>
+        <dir name="${s2jh.root}/core-service/target/classes">
+            <exclude name="META-INF/**" />
+        </dir>
+        <dir name="${s2jh.root}/common-service/target/classes">
+            <exclude name="META-INF/**" />
+        </dir>
+    </classpath>
+
+    <web>
+        <link target="/">
+            <dir name="${s2jh.root}/prototype/src/main/webapp">
+            </dir>
+        </link>
+        <link target="/">
+            <dir name="${s2jh.root}/assets-resource/src/main/resources/META-INF/resources">
+            </dir>
+        </link>        
+        <link target="/">
+            <dir name="${s2jh.root}/common-service/src/main/resources/META-INF/resources">
+            </dir>
+        </link>         
+    </web>
+
+</application>
+```
+
+通过此方式，基本可以实现在Eclipse IDE中随意修改JS/JSP/Java等文件内容，如页面逻辑调整/添加实例方法/方法内部逻辑变更等，JRebel会自动重新加载相应代码实现并且无需重启应用Server即可实时看到最新Java代码运行的效果，极大的提高了开发效率。
+
+当然，如果是变更了Spring Bean等一些定义，Hibernate Entity等一些定义，虽然JRebel对此有所支持，只是目前看到的效果此类变动的更新基本上算是重新加载整个容器了，而且很可能存在资源释放异常等问题，因此此类变更建议还不如直接重启应用服务器来的快些。
