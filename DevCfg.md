@@ -129,7 +129,7 @@ STS自带一个基于Tomcat的vfabric-tc-server，可以直接用于开发调试
 
 为了最大化提高开发效率，避免不必要的随时重启开发应用服务器导致的时间浪费，框架尝试了一下maven-tomcat-plugin、 cargo-maven2-plugin、以及jetty-maven-plugin等几种热部署方式，由于框架布局分解成多个项目依赖形式，同时采用了Servlet3.0规范的Embedded Resource模式把一些JS/CSS/Img等静态资源分散在多个project中，也可能是还没有完全掌握更细节的配置选项，目前发现几个插件都无法很好的实现在IDE修改任何代码后能友好的实现热部署更新。
 
-目前已验证最有效的机制是基于JRebel方式实现高效的开发热部署支持，有关JRebel插件的具体安装配置用法请自行网上途径了解。框架提供一个基本的rebel.xml配置文件参考，其中s2jh.root环境变量可通过系统环境变量/Java启动-D参数等形式设定指向框架git根目录：
+目前已实际验证过本框架最有效的机制是基于JRebel方式实现高效的开发热部署支持，有关JRebel插件的具体安装配置用法请自行网上途径了解。框架提供一个基本的rebel.xml配置文件参考，其中s2jh.root环境变量可通过系统环境变量/Java启动-D参数等形式设定指向框架git根目录：
 
 ```XML
 <?xml version="1.0" encoding="UTF-8"?>
