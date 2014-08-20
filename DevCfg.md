@@ -136,25 +136,31 @@ STS自带一个基于Tomcat的vfabric-tc-server，可以直接用于开发调试
 <application xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.zeroturnaround.com" xsi:schemaLocation="http://www.zeroturnaround.com http://www.zeroturnaround.com/alderaan/rebel-2_0.xsd">
 
     <classpath>
+        <!-- 动态加载并监控当前web项目构建的java编译输出 -->
         <dir name="${s2jh.root}/prototype/target/classes">
         </dir>
+        <!-- 动态加载并监控core-service项目构建的java编译输出 -->
         <dir name="${s2jh.root}/core-service/target/classes">
             <exclude name="META-INF/**" />
         </dir>
+        <!-- 动态加载并监控common-service项目构建的java编译输出 -->
         <dir name="${s2jh.root}/common-service/target/classes">
             <exclude name="META-INF/**" />
         </dir>
     </classpath>
 
     <web>
+        <!-- 动态加载并监控当前web项目的web资源 -->
         <link target="/">
             <dir name="${s2jh.root}/prototype/src/main/webapp">
             </dir>
         </link>
+        <!-- 动态加载并监控assets-resource项目的web资源 -->
         <link target="/">
             <dir name="${s2jh.root}/assets-resource/src/main/resources/META-INF/resources">
             </dir>
-        </link>        
+        </link>   
+        <!-- 动态加载并监控common-service项目的web资源 -->     
         <link target="/">
             <dir name="${s2jh.root}/common-service/src/main/resources/META-INF/resources">
             </dir>
