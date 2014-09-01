@@ -46,6 +46,36 @@ UI组件部分的设计主要基于JQuery/Bootstrap及相关插件，在尽量�
     
 ![ui-validation](images/ui-validation.png)
 
+
+### Form表单数据的提交Confirm确认处理
+
+对于一些简单的单一字段值校验，如唯一性/可用性等，可以采用JQuery Validation标准的remote方法实现。但是对于一些复杂业务逻辑表单，有些数据需要进行复杂的组合校验，并且有些校验属于预警类需要用户一个反馈是否确认提交表单，比如典型的销售单提交时一般需要检查一下当前的可售库存，如果发现可售库存紧张或没有了，这时一般需要反馈用户这些预警信息，由用户来confirm确认是否允许库存不足情况下超卖下单，如果用户取消则不会创建任何数据库数据而是停留在表单界面以便用户修改数据再次提交;如果用户确认继续，则自动继续提交表单创建数据。
+
+用法示例：
+
+```Java
+    @MetaData("采购订单保存")
+    public HttpHeaders doSave() {
+        //先进行常规的must数据校验
+    
+        //检测本次提交表单没有用户已confirm确认标识，则进行相关预警校验检查
+        if (postNotConfirmedByUser()) {
+            List<String> messages = Lists.newArrayList();
+            if (true) {//改成实际的可售库存校验逻辑，反馈到前端提示用户确认是否超卖
+                messages.add("商品[123]库存紧张，可用库存量[2]");
+                messages.add("商品[234]库存紧张，可用库存量[3]");
+            }
+            if (messages.size() > 0) {
+                setModel(OperationResult.buildConfirmResult("销售单数据处理警告", messages));
+                //直接返回使用户进行Confirm确认
+                return buildDefaultHttpHeaders();
+            }
+
+            //所有must和confirm校验都通过，则进行业务数据提交
+            super.doSave();
+        }
+```
+
 ## 主要UI组件介绍说明
 
 以下组件说明主要对框架扩展的一些属性进行说明，插件本身的相关标准属性和用法请直接参考对应组件的官方文档或网上用法资料。文档目的是初步指导开发之用，除非必要不再对每个组件截图，建议直接运行应用实际体验各UI组件效果。文档只是扩展属性简要说明，具体用法可以通过属性搜索JS和JSP文件了解细节。
@@ -142,7 +172,7 @@ UI组件部分的设计主要基于JQuery/Bootstrap及相关插件，在尽量�
 
 ```Javascript
             /**
-             * 日期选取组件
+             * 日期选取组件：'.date-picker'
              * @param data-timepicker 布尔值标识是否支持时分选取
              */
 ```
@@ -162,6 +192,16 @@ UI组件部分的设计主要基于JQuery/Bootstrap及相关插件，在尽量�
                     <s3:datetextfield name="dateTo" current="true" />
                 </div>
             </div>
+```
+
+### 日期区间段选取组件
+
+* Javascript参数定义：
+
+```Javascript
+            /**
+             * 日期区间段选取组件：'input.input-daterangepicker'
+             */
 ```
 
 ### 树形结构数据下拉选取组件
@@ -199,4 +239,14 @@ UI组件部分的设计主要基于JQuery/Bootstrap及相关插件，在尽量�
                         <s:hidden name="category.id" />
                     </div>
                 </div>
+```
+
+### tooltips组件
+
+```Javascript
+            /**
+             * tooltips组件: .control-label[data-tooltips]
+             * 目前主要用在表单元素提示信息显示
+             * @param data-tooltipster-position 控制显示位置，默认top
+             */
 ```
